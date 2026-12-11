@@ -4,7 +4,7 @@
 (function(){
 const C={g:dash.colors[0],p:dash.colors[1],r:dash.colors[2],h:dash.colors[3]};
 const EXTRA={world:undefined,hist:undefined};
-d3.json('assets/world.json').then(d=>{EXTRA.world=d;},()=>{EXTRA.world=null;}).then(()=>{dash.draw('worldmap');dash.draw('centres');});
+d3.json('assets/world.json').then(d=>{EXTRA.world=d;WM.world=d;},()=>{EXTRA.world=null;}).then(()=>{dash.draw('worldmap');dash.draw('centres');dash.draw('globe');});
 d3.csv('results/historical_layouts.csv').then(d=>{EXTRA.hist=d;},()=>{EXTRA.hist=null;}).then(()=>{dash.draw('pics-hist');dash.draw('hist-counts');});
 const isW=r=>r.kind==='World map';
 const lonLabel=d=>{d=Math.round(d);return d===0?'0°':Math.abs(d)===180?'180°':Math.abs(d)+'°'+(d>0?'E':'W');};
@@ -29,18 +29,20 @@ dash.draw('story-nums',()=>{const s=dash.data('story');if(s.status!=='ok')return
 dash.draw('hist-counts',()=>{if(!EXTRA.hist)return;const n=g=>EXTRA.hist.filter(r=>r.layout_group===g);
  document.querySelectorAll('[data-hist]').forEach(el=>{const k=el.dataset.hist;const v=k==='other'?n('other layout').length:k==='other_langs'?new Set(n('other layout').map(r=>r.language)).size:k==='gw'?n('Greenwich-like').length:k==='notworld'?n('not a whole-world map').length:EXTRA.hist.length;el.classList.remove('dash-skeleton');el.textContent=v;});});
 
+// shared by the flat map and the globe: per-country counts, and the fill colour for a country
+WM.countryStats=langs=>{const by=new Map();langs.forEach(r=>{const k=r.google_country;if(!by.has(k))by.set(k,{country:r.country,world:0,pac:0,ru:0,oth:0,langs:[]});const c=by.get(k);c.world+=+r.n_world;c.pac+=+r.n_pacific;c.ru+=+r.n_eurasia;c.oth+=+r.n_nonstd_strict;c.langs.push(r.language);});return by;};
+WM.countryFill=(by,f,base,nodata)=>{const c=by.get(f.properties.iso2);if(!c||c.world<5)return nodata||'var(--wm-nodata)';const p=c.oth/c.world,r=c.ru/c.world;
+ if(p===0&&r===0)return base;const k=v=>0.12+0.88*Math.pow(v,0.7);return p>=r?d3.interpolateRgb(base,C.p)(k(p)):d3.interpolateRgb(base,C.r)(k(r));};
 // ---------- the world, re-centrable, coloured by what each country's searches returned ----------
 WM.mapCentre=10;
 document.querySelectorAll('[data-centre]').forEach(b=>b.addEventListener('click',()=>{WM.mapCentre=+b.dataset.centre;document.querySelectorAll('[data-centre]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));dash.draw('worldmap');}));
 dash.draw('worldmap',el=>{const lg=dash.data('langs');if(lg.status!=='ok'||!EXTRA.world){if(EXTRA.world===null||lg.status==='error')WM.fail(el,{status:'error'});return;}
- const by=new Map();lg.data.forEach(r=>{const k=r.google_country;if(!by.has(k))by.set(k,{country:r.country,world:0,pac:0,ru:0,oth:0,langs:[]});const c=by.get(k);c.world+=+r.n_world;c.pac+=+r.n_pacific;c.ru+=+r.n_eurasia;c.oth+=+r.n_nonstd_strict;c.langs.push(r.language);});
+ const by=WM.countryStats(lg.data);
  el.replaceChildren();const W=el.clientWidth,H=Math.round(W*0.49);el.style.minHeight=H+'px';
  const svg=d3.select(el).append('svg').attr('height',H).attr('viewBox',`0 0 ${W} ${H}`).attr('role','img').attr('aria-label','World map coloured by the layout of the world maps each country’s searches returned');
  const proj=d3.geoEqualEarth().rotate([-WM.mapCentre,0]).fitExtent([[2,2],[W-2,H-2]],{type:'Sphere'}),path=d3.geoPath(proj);
  svg.append('path').attr('d',path({type:'Sphere'})).style('fill','var(--wm-sea)').style('stroke','var(--color-border-line)');
- const base=getComputedStyle(el).getPropertyValue('--wm-gw-pale').trim()||'#cfdcf3';
- const fill=f=>{const c=by.get(f.properties.iso2);if(!c||c.world<5)return 'var(--wm-nodata)';const p=c.oth/c.world,r=c.ru/c.world;
-  if(p===0&&r===0)return base;const k=v=>0.12+0.88*Math.pow(v,0.7);return p>=r?d3.interpolateRgb(base,C.p)(k(p)):d3.interpolateRgb(base,C.r)(k(r));};
+ const base=getComputedStyle(el).getPropertyValue('--wm-gw-pale').trim()||'#cfdcf3';const fill=f=>WM.countryFill(by,f,base);
  const tip=WM.tip(el);
  svg.append('g').selectAll('path').data(EXTRA.world.features).join('path').attr('d',path).style('fill',fill).style('stroke','var(--color-bg)').style('stroke-width',0.5)
   .on('pointermove',(ev,f)=>{const c=by.get(f.properties.iso2);WM.show(el,tip,ev,c?[c.country||f.properties.name,c.world?`${c.world} whole-world maps (${c.langs.length} search${c.langs.length>1?'es':''})`:'No whole-world map returned',c.world?`${c.oth} in another layout · ${c.ru} Russian-centred`:'',c.langs.slice(0,6).join(', ')+(c.langs.length>6?'…':'')]:[f.properties.name,'Not searched']);}).on('pointerleave',()=>tip.hidden=true);
@@ -83,7 +85,7 @@ dash.draw('tiles',el=>{const im=dash.data('images'),lg=dash.data('langs');if(im.
  const what=r=>r.kind==='World map'?(+r.nonstandard?'World map, other layout':+r.eurasia_shift?'World map, Russian-centred':'World map, Greenwich layout'):r.kind;
  WM.REG.forEach(reg=>{const ls=lg.data.filter(r=>r.region===reg);if(!ls.length)return;
   const box=document.createElement('div');box.className='wm-tiles-reg';const h=document.createElement('h4');h.textContent=reg;box.append(h);
-  ls.forEach(l=>{const row=document.createElement('div');row.className='wm-tiles-row';const nm=document.createElement('span');nm.textContent=l.language;nm.title=`${l.language}: “${l.query}”`;row.append(nm);
+  ls.forEach(l=>{const row=document.createElement('div');row.className='wm-tiles-row';const nm=document.createElement('span');nm.textContent=l.language;nm.title=`${l.language}: “${l.query}”`;nm.dataset.lang=l.lang_id;row.append(nm);
    const t=document.createElement('span');t.className='t';(by.get(l.lang_id)||[]).slice().sort((a,b)=>+a.rank-+b.rank).forEach(r=>{const a=document.createElement('a');a.className=cls(r);a.href='gallery.html#i'+r.id;a.title=`${l.language} #${r.rank}: ${what(r)}`;t.append(a);});
    row.append(t);box.append(row);});
   el.append(box);});});

@@ -1,4 +1,4 @@
-# How the world draws the world
+# How the world draws its maps
 
 What does a "world map" look like depending on the language you search in? We ran one Google Images search for "world map" in **163 languages** (10–11 Dec 2026), kept the top 18 results each (2,934 images), coded every image by hand, and measured where each whole-world map is centred.
 
