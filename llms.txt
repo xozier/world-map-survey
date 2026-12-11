@@ -13,6 +13,7 @@ Start with AGENTS.md. Use neutral wording: "Greenwich layout" / "other layout" /
 ## Data
 - [results/images.csv](results/images.csv): one row per image (id = "lang_index.rank0")
 - [results/langs.csv](results/langs.csv): one row per language search
+- [results/historical_layouts.csv](results/historical_layouts.csv): layout coding of the 59 historical maps (22 in other layouts)
 - [results/stats.json](results/stats.json), [results/models.json](results/models.json)
 - [manifest.json](manifest.json): every file with a description
 - Thumbnails: pipeline/thumbs/{lang:03d}_{rank0:02d}.jpg (see pipeline/meta.json for exact names)

@@ -9,4 +9,7 @@
 7. **Statistics.** statsmodels binomial GLMs with HC1 errors; Spearman correlations; Mann–Whitney tests on centres between neighbours; population- and speaker-weighted shares.
 8. **Stacks** (`stacks.py`). Each measured map is cropped to its frame, resized to 480×240 without re-aligning, and averaged ("as printed"). Comparison stacks give each group its own colour.
 
+9. **Picture tables** (`picture_tables.py`). One for modern maps in other layouts and a separate one for historical maps, laid out as HTML and photographed with headless Chrome.
+10. **Historical layouts.** The 59 historical maps were sorted by eye into other layout, Greenwich-like, or not a whole-world map (`results/historical_layouts.csv`).
+
 **Limits:** one query, one time, one location; thumbnails only; one coder; four searches asked for kids' or classroom maps; small languages have very few maps.

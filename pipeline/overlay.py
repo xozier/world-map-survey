@@ -18,7 +18,7 @@ def overlay(path,a,size=(260,170)):
     est.TW,est.TH=96,52
     out=Image.fromarray(arr);out.thumbnail(size);return out
 def sheet(items,fn,cols=5):
-    F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',13)
+    F=__import__('fonts').font(13,True)
     CW,CH=270,190;rows=(len(items)+cols-1)//cols
     sh=Image.new('RGB',(cols*CW,rows*CH),'white');d=ImageDraw.Draw(sh)
     for k,(path,a,lab) in enumerate(items):

@@ -1,10 +1,12 @@
 import json,numpy as np,pandas as pd
 from PIL import Image,ImageDraw,ImageFont
 from est import water_mask
+from fonts import font
+OUT='../results/figures/stacks/'  # final location of the stack images
 im=pd.read_csv('out/images.csv',keep_default_na=False,na_values=[''],dtype={'id':str})
 a2={a['id']:a for a in json.load(open('auto2.json'))}
 W0,H0=480,240
-F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',15);Fs=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',13)
+F=font(15,True);Fs=font(13)
 masks={}
 for r in im[im.kind=='World map'].itertuples():
     a=a2.get(r.id)
@@ -28,7 +30,7 @@ def render(ids,title,fn,color=(24,70,140)):
     out=Image.fromarray(cmap(v,color));full=Image.new('RGB',(W0,H0+44),'white');full.paste(out,(0,44));d=ImageDraw.Draw(full)
     d.text((4,4),title,fill='black',font=F);d.text((4,24),f"{len(ids)} maps stacked as printed; darker = land in more maps",fill=(90,90,90),font=Fs)
     d.line([(W0//2,44),(W0//2,H0+44)],fill=(230,60,60),width=1)
-    full.save('stacks/'+fn,quality=86);return len(ids)
+    full.save(OUT+fn,quality=86);return len(ids)
 def two(groups,title,fn):
     canvas=np.ones((H0,W0,3),np.float32)*np.array([0.96,0.97,0.98]);ns=[]
     for lab,col,ids in groups:
@@ -41,7 +43,7 @@ def two(groups,title,fn):
     d.text((4,4),title,fill='black',font=F);d.text((4,24),'Maps stacked as printed, one colour per group',fill=(90,90,90),font=Fs)
     for k,(lab,col,ids) in enumerate(groups):
         y=H0+50+22*k;d.rectangle([6,y,20,y+14],fill=tuple(col));d.text((28,y),f"{lab} ({ns[k]} maps)",fill='black',font=Fs)
-    full.save('stacks/'+fn,quality=86);return ns
+    full.save(OUT+fn,quality=86);return ns
 W=im[im.kind=='World map']
 made=[]
 def ids(df): return list(df.id)
@@ -51,8 +53,8 @@ for reg in ['East Asia','Southeast Asia','South Asia','Central Asia','Russia (re
     n=render(ids(W[W.region==reg]),reg,fn)
     if n: made.append((fn,reg,n))
 for b,c in [('Greenwich',(24,70,140)),('Pacific',(170,40,60)),('Eurasia-shifted',(40,120,70))]:
-    fn='band_'+b.lower()+'.jpg';made.append((fn,{'Greenwich':'Centred near Greenwich','Pacific':'Pacific-centred','Eurasia-shifted':'Centred east of Europe'}[b],render(ids(W[W.centre_band==b]),{'Greenwich':'All Greenwich-centred maps','Pacific':'All Pacific-centred maps','Eurasia-shifted':'All maps centred east of Europe'}[b],fn,c)))
-made.append(('southup.jpg','Upside-down maps',render(ids(W[W.south_up==1]),'Upside-down (south-up) maps','southup.jpg',(120,60,150))))
+    fn={'Eurasia-shifted':'band_russian-centred.jpg'}.get(b,'band_'+b.lower()+'.jpg');made.append((fn,{'Greenwich':'Centred near Greenwich','Pacific':'Pacific-centred','Eurasia-shifted':'Russian-centred (38–75°E)'}[b],render(ids(W[W.centre_band==b]),{'Greenwich':'All Greenwich-centred maps','Pacific':'All Pacific-centred maps','Eurasia-shifted':'All Russian-centred maps (38–75°E)'}[b],fn,c)))
+made.append(('southup.jpg','South-up maps',render(ids(W[W.south_up==1]),'South-up maps','southup.jpg',(120,60,150))))
 made.append(('kids.jpg',"Kids' maps",render(ids(W[W.kids==1]),"Kids' maps",'kids.jpg',(200,110,20))))
 made.append(('size.jpg','Size-debate maps',render(ids(W[W.special.isin(['projection comparison','equal-area','cartogram'])]),'Equal-area, cartogram and size-comparison maps','size.jpg',(20,130,120))))
 made.append(('oecd.jpg','OECD countries',render(ids(W[W.oecd==1]),'Searches from OECD countries','oecd.jpg')))
@@ -67,10 +69,10 @@ made.append(('cmp_arab_persian_turkish.jpg','Arabic vs Persian vs Turkish',two([
 made.append(('cmp_spanish.jpg','Spain vs Latin America',two([('Spain',(200,40,60),L('Spanish')),('Mexico, Argentina, Chile',(30,90,220),L('Spanish (Mexico)','Spanish (Argentina)','Spanish (Chile)')),('Brazil',(20,150,80),L('Portuguese (Brazil)'))],'Spain vs Spanish-speaking Latin America vs Brazil','cmp_spanish.jpg')))
 made.append(('cmp_india_sea.jpg','South vs Southeast Asia',two([('South Asia',(200,40,60),ids(W[W.region=='South Asia'])),('Southeast Asia',(30,90,220),ids(W[W.region=='Southeast Asia']))],'South Asian vs Southeast Asian results','cmp_india_sea.jpg')))
 made.append(('cmp_africa_eu.jpg','Africa vs Europe',two([('African-language searches',(200,40,60),ids(W[W.continent=='AF'])),('Europe',(30,90,220),ids(W[W.region=='Europe']))],'African-language results vs European results','cmp_africa_eu.jpg')))
-json.dump(made,open('stacks/index.json','w'),indent=1)
+json.dump(made,open(OUT+'index.json','w'),indent=1)
 for x in made: print(x)
 P=W[W.centre_band=='Pacific']
-two([('Korean',(200,40,60),ids(P[P.language=='Korean'])),('Chinese (both)',(30,90,220),ids(P[P.language.isin(['Chinese (Simplified)','Chinese (Traditional)'])])),('Japanese',(20,150,80),ids(P[P.language=='Japanese']))],'Pacific-centred maps only: Korean vs Chinese vs Japanese','cmp_kcj_pacific.jpg')
+two([('Korean',(200,40,60),ids(P[P.language=='Korean'])),('Chinese (both)',(30,90,220),ids(P[P.language.isin(['Chinese (Simplified)','Chinese (Traditional)'])])),('Japanese',(20,150,80),ids(P[P.language=='Japanese']))],'Pacific-centred maps: Korean, Chinese, Japanese','cmp_kcj_pacific.jpg')
 # contact sheets
 def sheet(df,fn,title,cols=6,cw=200,ch=150):
     from PIL import Image as I
@@ -80,9 +82,9 @@ def sheet(df,fn,title,cols=6,cw=200,ch=150):
         import os
         if not os.path.exists(p): p=p[:-3]+'png'
         t=I.open(p).convert('RGB');t.thumbnail((cw-8,ch-4));x=(k%cols)*cw;y=40+(k//cols)*(ch+40)
-        S.paste(t,(x+4,y));lab=r.language[:22];tag=('south-up ' if r.south_up else '')+(str(r.centre_band) if isinstance(r.centre_band,str) else (r.special or ''))
+        S.paste(t,(x+4,y));lab=r.language[:22];tag=('south-up ' if r.south_up else '')+(str(r.centre_band) if isinstance(r.centre_band,str) else (r.special or '')).replace('Eurasia-shifted','Russian-centred')
         d.text((x+4,y+ch),lab,fill='black',font=Fs);d.text((x+4,y+ch+16),tag[:26],fill=(170,40,60),font=Fs)
-    S.save('stacks/'+fn,quality=84)
-sheet(W[W.nonstandard==1].sort_values(['lang_id','rank']),'sheet_nonstandard.jpg','Every non-standard whole-world map found (as printed)')
-sheet(W[W.eurasia_shift==1].sort_values(['lang_id','rank']),'sheet_eurasia.jpg','Every map centred east of Europe (38–75°E)')
+    S.save(OUT+fn,quality=84)
+sheet(W[W.nonstandard==1].sort_values(['lang_id','rank']),'sheet_other_layouts.jpg','Every whole-world map in a layout other than the Greenwich layout (as printed)')
+sheet(W[W.eurasia_shift==1].sort_values(['lang_id','rank']),'sheet_russian_centred.jpg','Every Russian-centred map (38–75°E)')
 sheet(W[W.special.isin(['projection comparison','equal-area','cartogram'])].sort_values(['lang_id','rank']),'sheet_size.jpg','Every size-debate map (equal-area, cartogram, Mercator comparison)')

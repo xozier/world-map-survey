@@ -73,7 +73,7 @@ dash.draw('centre-hist',el=>{const s=dash.data('images');if(s.status!=='ok')retu
  const v=s.data.filter(r=>isW(r)&&WM.has(r.centre_lon)).map(r=>+r.centre_lon);
  WM.hist(el,v,{domain:[-180,180],step:10,aria:'Distribution of map centres',tf:d=>d===0?'0°':Math.abs(d)+'°'+(d>0?'E':'W'),color:b=>b.x0>=120||b.x0<-150?dash.colors[1]:b.x0>=38&&b.x0<75?dash.colors[2]:dash.colors[0],lines:[{v:0,t:'Greenwich'}]});});
 dash.draw('bands',el=>{const s=dash.data('bands');if(s.status!=='ok')return WM.fail(el,s);
- const nm={Greenwich:'Greenwich layout (30°W–38°E)','Eurasia-shifted':'Russian-centred (38–75°E)',Pacific:'Pacific (120°E–150°W)',Americas:'Americas (150°W–30°W)','Not measured':'Not measured, standard by eye'};
+ const nm={Greenwich:'Greenwich layout','Eurasia-shifted':'Russian-centred',Pacific:'Pacific-centred',Americas:'Americas-centred','Not measured':'Centre not determined'};
  WM.hbars(el,s.data.map(r=>({label:nm[r.band]||r.band,value:r.share,text:`${r.maps} (${r.share}%)`})),{max:100,aria:'Maps per centre band'});});
 dash.draw('home-scatter',el=>{const im=dash.data('images');if(im.status!=='ok')return WM.fail(el,im);
  const by=d3.group(im.data.filter(r=>isW(r)&&WM.has(r.centre_lon)),r=>r.language);
@@ -94,13 +94,13 @@ dash.draw('langbars',el=>{const s=dash.data('lang_any');if(s.status!=='ok')retur
  g.append('text').attr('x',d=>x(d.share)+6).attr('y',rh/2+4).text(d=>`${d.nonstd} of ${d.world}`);
  g.append('rect').attr('width',W).attr('height',rh).style('fill','transparent').on('pointermove',(ev,d)=>WM.show(el,tip,ev,[d.language,`${d.nonstd} of ${d.world} in another layout (${d.share}%)`,`${d.pacific} Pacific-centred`])).on('pointerleave',()=>tip.hidden=true);
  el.appendChild(tip);});
-dash.draw('nonstd-types',el=>{const s=dash.data('nonstd_types');if(s.status!=='ok')return WM.fail(el,s);WM.hbars(el,s.data.map(r=>({label:r.type,value:r.maps})),{aria:'Kinds of non-standard map'});});
+dash.draw('nonstd-types',el=>{const s=dash.data('nonstd_types');if(s.status!=='ok')return WM.fail(el,s);WM.hbars(el,s.data.map(r=>({label:r.type,value:r.maps})),{aria:'Kinds of other layout'});});
 dash.draw('rank',el=>{const s=dash.data('by_rank');if(s.status!=='ok')return WM.fail(el,s);
  WM.hbars(el,s.data.map(r=>({label:'Results '+r.ranks,value:r.share,text:`${r.share}% of ${r.maps}`})),{aria:'Share in other layouts by result position'});});
 dash.draw('nonstd-table',el=>{const s=dash.data('nonstd_list');el.replaceChildren();if(s.status!=='ok'){const td=el.insertRow().insertCell();td.colSpan=8;td.textContent='—';return;}
  s.data.forEach(r=>{const tr=el.insertRow();tr.dataset.key=encodeURIComponent(r.id);[r.language,r.rank,r.type,r.centre,r.kids,r.languages,r.site].forEach((v,i)=>{const td=tr.insertCell();td.textContent=v;if(i===1||i===3||i===5)td.className='n';});});});
 
-dash.draw('eurasia-langs',el=>{const s=dash.data('eurasia_langs');if(s.status!=='ok')return WM.fail(el,s);WM.hbars(el,s.data.map(r=>({label:r.language,value:r.share,text:`${r.count} of ${r.world}`,color:dash.colors[2]})),{max:100,aria:'Maps centred east of Europe by language'});});
+dash.draw('eurasia-langs',el=>{const s=dash.data('eurasia_langs');if(s.status!=='ok')return WM.fail(el,s);WM.hbars(el,s.data.map(r=>({label:r.language,value:r.share,text:`${r.count} of ${r.world}`,color:dash.colors[2]})),{max:100,aria:'Russian-centred maps by language'});});
 dash.draw('size-langs',el=>{const s=dash.data('size_langs');if(s.status!=='ok')return WM.fail(el,s);WM.hbars(el,s.data.map(r=>({label:r.language,value:r.maps,color:dash.colors[3]})),{aria:'Size-debate maps by language'});});
 dash.draw('continents',el=>{const s=dash.data('by_continent');if(s.status!=='ok')return WM.fail(el,s);
  const keys=['nonstd','eurasia','size','kids'],lab={nonstd:'Other layout',eurasia:'Russian-centred',size:'Size debate',kids:'Kids’ maps'};

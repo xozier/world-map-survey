@@ -8,7 +8,7 @@ We ran one Google Images search for "world map" in each of **163 languages**, ke
 
 - Searches were done on 10–11 Dec 2026 from a browser in Korea, using each language's own word for "world map" and the matching Google country domain.
 - The owner is Zahra (SNU). Final report: a Claude "Data" artifact, "How the world draws the world" (slug `b787a173-5dba-4a8e-9665-2f6d3f65c672`). `report/` holds a copy of its files.
-- **Next planned task:** run the same analyses on the **59 historical maps** (class `H`). See `docs/NEXT_HISTORICAL.md`.
+- The 59 historical maps (class `H`) have a first layout coding in `results/historical_layouts.csv` and their own picture table and report chapter. The fuller historical analysis is still open; see `docs/NEXT_HISTORICAL.md`.
 
 ## Hard rules (from the owner)
 
@@ -19,7 +19,7 @@ We ran one Google Images search for "world map" in each of **163 languages**, ke
 
 ## Live site
 
-- Report: https://xozier.github.io/world-map-survey/ (`index.html`, standalone; runs on the same `assets/core.js` + `assets/charts.js` as the Claude artifact, with a small stand-in for the dashboard runtime)
+- Report: https://xozier.github.io/world-map-survey/ (`index.html`, standalone). It is the narrative version, rewritten on 11 Dec 2026 for general readers: 15 chapters, each titled with its finding. It runs on `assets/core.js` + `assets/charts.js` (shared with the Claude artifact, with a small stand-in for the dashboard runtime) plus `assets/story.js` (the re-centrable world map, the centre chart, the tile grid and the picture grids).
 - Every thumbnail, by language: https://xozier.github.io/world-map-survey/gallery.html (anchor `#i{id}` per image, `#l{lang_id}` per language)
 - Machine-readable index of every file: `manifest.json`; short summary for LLMs: `llms.txt`
 - Raw files: `https://xozier.github.io/world-map-survey/<path>` or `https://raw.githubusercontent.com/xozier/world-map-survey/main/<path>`
@@ -38,15 +38,17 @@ docs/
   NEXT_HISTORICAL.md      plan for the historical-maps follow-up
 results/                  final, analysis-ready outputs (start here for analysis)
   images.csv              one row per image (2,934)
+  historical_layouts.csv  hand-coded layout of the 59 historical maps (other layout / Greenwich-like / not a whole-world map)
   langs.csv               one row per language search (163)
   stats.json              weighted shares, correlations, neighbour tests, reuse ({rows:[{group,metric,value,n,note}]})
   models.json             logistic regression odds ratios ({rows:[...]})
   figures/stacks/         37 "maps stacked on top of each other" images + index.json (title, n)
   figures/examples/       side-by-side triptychs and colour overlays
   figures/coding_sheets/  contact sheets used while hand-coding (s00–s54)
-  figures/other_layout_maps_by_language.png   the original captioned table
+  figures/other_layout_maps_by_language.png              picture table: the 57 modern maps in other layouts
+  figures/historical_other_layout_maps_by_language.png   picture table: the 22 historical maps in other layouts (kept separate)
 index.html, gallery.html  the public site (report + thumbnail gallery)
-assets/                   d3, core.js, charts.js used by index.html
+assets/                   d3, core.js, charts.js, story.js and world.json (country outlines) used by index.html
 manifest.json, llms.txt   machine-readable file index and LLM summary
 report/                   the Claude-artifact copy of the report (HTML + JS) and a local test harness
 pipeline/                 the working directory: scripts, intermediates, thumbnails
@@ -76,7 +78,11 @@ python extra.py        # localness etc. -> extra.json, langs.csv
 python report_data.py  # -> out/images.csv, out/langs.csv, out/stats.json
 python stacks.py       # -> stacks/*.jpg + stacks/index.json
 python triptych.py; python composite.py; python overlay.py   # example figures
+python picture_tables.py   # the two picture tables (needs Chrome; set CHROME=/path if it is not found)
+python world_json.py       # ../assets/world.json for the report's maps
 ```
+
+The figure scripts write straight into `../results/figures/`. Fonts come from `fonts.py` (DejaVu, system copy or the one bundled with matplotlib).
 
 - `est.py` and `runall.py` hold the first centre estimator. Its `water_mask`/`box` helpers are still imported, but `est2.py` is the one in use.
 - `report_data.py` writes metric names with the old wording ("non-standard"). `results/stats.json` is the same file with the neutral names; the report looks rows up by those names.
@@ -91,5 +97,7 @@ python triptych.py; python composite.py; python overlay.py   # example figures
 - 25 languages returned no whole-world map at all. Shares for languages with fewer than 5 whole-world maps are noisy, so most analyses filter to `n_world >= 5`.
 
 ## Report (artifact) notes
+
+`report/` is the older, dashboard-style version that the Claude artifact shows. It has not been restructured to match `index.html`, and the images stored with the artifact still carry their old burned-in titles; only the chart labels in `report/charts.js` were updated. `index.html` is not generated: edit it by hand.
 
 The report is a Claude Data artifact: `files/index.html`, `files/core.js` (helpers and `dash.calc` derived tables) and `files/charts.js` (drawings). Datasets `langs`, `images`, `stats` and `models` point at the uploaded blobs. `report/blobs.json` maps the figure filenames to their blob ids. To check the page offline, run `python report/shot.py` (Playwright + Chromium). It loads `report/mock.html`, which fakes the `dash` API.

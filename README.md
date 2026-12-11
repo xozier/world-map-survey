@@ -5,7 +5,8 @@ What does a "world map" look like depending on the language you search in? We ra
 **Report:** https://xozier.github.io/world-map-survey/ · **All thumbnails:** [gallery.html](https://xozier.github.io/world-map-survey/gallery.html) · **Agents:** start with [AGENTS.md](AGENTS.md)
 
 ## Headlines
-- 96% of whole-world maps use the **Greenwich layout** (centred near 0°, north up). That makes it the most common layout in this sample, not the correct one.
+- 89% of whole-world maps use the **Greenwich layout** (Europe and Africa in the middle, north up), and only 4% are in another layout. That makes it the most common layout in this sample, not the correct one.
+- The typical Greenwich-layout map is not centred on Greenwich but near 9°E, which puts the map's edge at the Bering Strait.
 - **East Asia is the exception.** Most Korean and Japanese results, and a third of Chinese ones, are Pacific-centred, all at about the same meridian (~151°E). It is a shared regional layout, not each country centring on itself.
 - Russian-language maps are centred about 30° further east (~39°E), and that map family is copied across post-Soviet languages.
 - Weighted by population, 11% of maps people see are in another layout. Once East Asia is removed, GDP, OECD membership and number of speakers predict nothing.
@@ -26,4 +27,4 @@ More in [docs/FINDINGS.md](docs/FINDINGS.md).
 ## Caveats
 One search per language, from one place (Korea), at one time. Thumbnails only. Coded by one coder (Claude). Four searches asked for kids' or classroom maps. The thumbnails belong to their original publishers and are included for research and reproducibility; each one links to its source page in `results/images.csv`.
 
-Historical maps (59) are kept apart for a follow-up analysis.
+Historical maps (59) are kept apart. Their layouts are coded in `results/historical_layouts.csv`; 22 are in layouts other than north-up with Europe in the middle, and have their own picture table and report chapter.

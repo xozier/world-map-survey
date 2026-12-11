@@ -31,6 +31,19 @@ Empty cells mean "not applicable" or "not measured". Booleans are stored as 0/1.
 | source_type | `Wikipedia`, `Shop`, `Stock/Pinterest`, `Education`, `News`, `Social/forum`, `Other` (from the page domain) |
 | source_domain, source_page | the page the thumbnail came from |
 
+## results/historical_layouts.csv: one row per historical map (59)
+
+Coded by eye from the thumbnails on 11 Dec 2026. Historical maps are never pooled with modern ones.
+
+| column | meaning |
+|---|---|
+| id, lang_id, language, region, rank | as in images.csv |
+| layout_group | `other layout` (22), `Greenwich-like` (27: north at the top with Europe, the Atlantic or the Old World in the middle) or `not a whole-world map` (10: fragments, details, regional maps, sky charts) |
+| what | which map it is, as far as it could be identified |
+| layout | how it is laid out, in words |
+| top | which direction is at the top: `north`, `south`, `east`, or empty |
+| source_domain, source_page | as in images.csv |
+
 ## results/langs.csv: one row per search (163)
 
 | column | meaning |

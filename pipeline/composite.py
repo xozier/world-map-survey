@@ -1,8 +1,9 @@
 import json,numpy as np
+from fonts import font
 from PIL import Image,ImageDraw,ImageFont
 from est import water_mask
 img={x['id']:x for x in json.load(open('images.json'))};a2={a['id']:a for a in json.load(open('auto2.json'))}
-F=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',16)
+F=font(16,True)
 W,H=720,360
 def landmask(x):
     a=a2[x['id']];im=Image.open(x['file']);w=water_mask(im)
@@ -28,9 +29,9 @@ def panel(groups,fn,title):
 def ids_for(lang,band=None,min_fit=0.5):
     return [k for k,x in img.items() if x['lang']==lang and x['cls']=='W' and x['centre'] is not None and (band is None or x['band']==band) and k in a2 and a2[k].get('ok')]
 EA=[('Korean',(220,40,60),ids_for('Korean','Pacific')),('Chinese (Simplified)',(30,90,220),ids_for('Chinese (Simplified)','Pacific')+ids_for('Chinese (Traditional)','Pacific')),('Japanese',(20,160,80),ids_for('Japanese','Pacific'))]
-panel(EA,'assets/overlay_east_asia.png','Pacific-centred maps stacked: Korea vs China/Taiwan vs Japan')
+panel(EA,'../results/figures/examples/overlay_east_asia.png','Pacific-centred maps stacked: Korea vs China/Taiwan vs Japan')
 EN=[('English (US)',(220,40,60),ids_for('English (US)')),('UK & Ireland (Welsh, Gaelic, Irish)',(30,90,220),ids_for('Welsh')+ids_for('Scottish Gaelic')+ids_for('Irish')),('English (Australia)',(20,160,80),ids_for('English (Australia)'))]
-panel(EN,'assets/overlay_english.png','Standard maps stacked: USA vs UK/Ireland vs Australia')
+panel(EN,'../results/figures/examples/overlay_english.png','Greenwich-layout maps stacked: USA vs UK/Ireland vs Australia')
 RU=[('Russian',(220,40,60),ids_for('Russian')),('German & French',(30,90,220),ids_for('German')+ids_for('French'))]
-panel(RU,'assets/overlay_russia_west.png','All world maps stacked: Russian vs German/French results')
+panel(RU,'../results/figures/examples/overlay_russia_west.png','All world maps stacked: Russian vs German/French results')
 for g in (EA,EN,RU): print([(l,len(i)) for l,c,i in g])

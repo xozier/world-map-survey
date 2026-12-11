@@ -11,17 +11,17 @@
  "files": [
   {
    "path": "AGENTS.md",
-   "bytes": 7381,
+   "bytes": 8690,
    "description": "Agent guide: start here"
   },
   {
    "path": "README.md",
-   "bytes": 2245,
+   "bytes": 2575,
    "description": "Overview"
   },
   {
    "path": "assets/charts.js",
-   "bytes": 20815,
+   "bytes": 20748,
    "description": "Site script"
   },
   {
@@ -35,28 +35,38 @@
    "description": "Site script"
   },
   {
+   "path": "assets/story.js",
+   "bytes": 13890,
+   "description": "Site script: narrative figures (re-centrable map, centre chart, tile grid, picture grids)"
+  },
+  {
+   "path": "assets/world.json",
+   "bytes": 174089,
+   "description": "Country outlines (GeoJSON from Natural Earth 110m) with iso2 codes, for the report maps"
+  },
+  {
    "path": "docs/CODING_SCHEME.md",
    "bytes": 1508,
    "description": "Documentation"
   },
   {
    "path": "docs/DATA_DICTIONARY.md",
-   "bytes": 5303,
+   "bytes": 6008,
    "description": "Documentation"
   },
   {
    "path": "docs/FINDINGS.md",
-   "bytes": 3037,
+   "bytes": 5067,
    "description": "Documentation"
   },
   {
    "path": "docs/METHOD.md",
-   "bytes": 1972,
+   "bytes": 2317,
    "description": "Documentation"
   },
   {
    "path": "docs/NEXT_HISTORICAL.md",
-   "bytes": 851,
+   "bytes": 1216,
    "description": "Documentation"
   },
   {
@@ -71,12 +81,12 @@
   },
   {
    "path": "index.html",
-   "bytes": 40158,
+   "bytes": 58845,
    "description": "Report page"
   },
   {
    "path": "llms.txt",
-   "bytes": 1488,
+   "bytes": 1618,
    "description": "LLM summary"
   },
   {
@@ -101,7 +111,7 @@
   },
   {
    "path": "pipeline/composite.py",
-   "bytes": 2463,
+   "bytes": 2493,
    "description": "Pipeline script or intermediate"
   },
   {
@@ -160,6 +170,11 @@
    "description": "Pipeline script or intermediate"
   },
   {
+   "path": "pipeline/fonts.py",
+   "bytes": 545,
+   "description": "Font helper for the figure scripts"
+  },
+  {
    "path": "pipeline/images.json",
    "bytes": 1791850,
    "description": "Main image table (JSON)"
@@ -216,8 +231,13 @@
   },
   {
    "path": "pipeline/overlay.py",
-   "bytes": 1246,
+   "bytes": 1202,
    "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/picture_tables.py",
+   "bytes": 6523,
+   "description": "Builds the two picture tables"
   },
   {
    "path": "pipeline/report_data.py",
@@ -241,7 +261,7 @@
   },
   {
    "path": "pipeline/stacks.py",
-   "bytes": 8803,
+   "bytes": 8861,
    "description": "Pipeline script or intermediate"
   },
   {
@@ -256,7 +276,7 @@
   },
   {
    "path": "pipeline/triptych.py",
-   "bytes": 2009,
+   "bytes": 1985,
    "description": "Pipeline script or intermediate"
   },
   {
@@ -265,13 +285,18 @@
    "description": "Visual check of auto fits (ok/bad)"
   },
   {
+   "path": "pipeline/world_json.py",
+   "bytes": 1470,
+   "description": "Builds assets/world.json"
+  },
+  {
    "path": "report/blobs.json",
    "bytes": 2261,
    "description": "Claude-artifact copy of the report"
   },
   {
    "path": "report/charts.js",
-   "bytes": 20815,
+   "bytes": 20796,
    "description": "Claude-artifact copy of the report"
   },
   {
@@ -596,12 +621,12 @@
   },
   {
    "path": "results/figures/examples/overlay_east_asia.png",
-   "bytes": 337701,
+   "bytes": 333108,
    "description": "Example triptych or overlay"
   },
   {
    "path": "results/figures/examples/overlay_english.png",
-   "bytes": 366169,
+   "bytes": 363222,
    "description": "Example triptych or overlay"
   },
   {
@@ -611,223 +636,233 @@
   },
   {
    "path": "results/figures/examples/overlay_russia_west.png",
-   "bytes": 295534,
+   "bytes": 288605,
    "description": "Example triptych or overlay"
   },
   {
    "path": "results/figures/examples/trip_east_asia.jpg",
-   "bytes": 414345,
+   "bytes": 414757,
    "description": "Example triptych or overlay"
   },
   {
    "path": "results/figures/examples/trip_english.jpg",
-   "bytes": 250224,
+   "bytes": 250394,
    "description": "Example triptych or overlay"
   },
   {
    "path": "results/figures/examples/trip_other_centred.jpg",
-   "bytes": 264641,
+   "bytes": 264599,
    "description": "Example triptych or overlay"
   },
   {
    "path": "results/figures/examples/trip_russia_germany.jpg",
-   "bytes": 224868,
+   "bytes": 224956,
    "description": "Example triptych or overlay"
   },
   {
+   "path": "results/figures/historical_other_layout_maps_by_language.png",
+   "bytes": 4311648,
+   "description": "Picture table: the 22 historical maps in other layouts"
+  },
+  {
    "path": "results/figures/other_layout_maps_by_language.png",
-   "bytes": 9545255,
-   "description": "Original captioned table of other-layout maps by language and query"
+   "bytes": 7570098,
+   "description": "Picture table: the 57 modern whole-world maps in other layouts"
   },
   {
    "path": "results/figures/stacks/all.jpg",
-   "bytes": 19821,
-   "description": "Stacked-map image"
-  },
-  {
-   "path": "results/figures/stacks/band_eurasia-shifted.jpg",
-   "bytes": 24757,
+   "bytes": 19765,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/band_greenwich.jpg",
-   "bytes": 20464,
+   "bytes": 20493,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/band_pacific.jpg",
-   "bytes": 29601,
+   "bytes": 29658,
    "description": "Stacked-map image"
   },
   {
+   "path": "results/figures/stacks/band_russian-centred.jpg",
+   "bytes": 25229,
+   "description": "Stack of all Russian-centred maps"
+  },
+  {
    "path": "results/figures/stacks/cmp_africa_eu.jpg",
-   "bytes": 26408,
+   "bytes": 26239,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_arab_persian_turkish.jpg",
-   "bytes": 34160,
+   "bytes": 34054,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_ea_eu.jpg",
-   "bytes": 27809,
+   "bytes": 27748,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_india_sea.jpg",
-   "bytes": 27635,
+   "bytes": 27466,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_kcj.jpg",
-   "bytes": 37169,
+   "bytes": 37017,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_kcj_pacific.jpg",
-   "bytes": 38673,
+   "bytes": 37948,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_postsoviet_west.jpg",
-   "bytes": 27081,
+   "bytes": 26917,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_ru_west.jpg",
-   "bytes": 30513,
+   "bytes": 30451,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_spanish.jpg",
-   "bytes": 34363,
+   "bytes": 34287,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/cmp_us_uk_au.jpg",
-   "bytes": 34946,
+   "bytes": 34769,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/index.json",
-   "bytes": 2057,
+   "bytes": 2067,
    "description": "Titles and map counts for each stack image"
   },
   {
    "path": "results/figures/stacks/kids.jpg",
-   "bytes": 21001,
+   "bytes": 21016,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/nonoecd.jpg",
-   "bytes": 21937,
+   "bytes": 21966,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/oecd.jpg",
-   "bytes": 21535,
+   "bytes": 21572,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_caucasus.jpg",
-   "bytes": 27842,
+   "bytes": 27873,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_central_asia.jpg",
-   "bytes": 27338,
+   "bytes": 27350,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_east_africa.jpg",
-   "bytes": 28475,
+   "bytes": 28508,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_east_asia.jpg",
-   "bytes": 29372,
+   "bytes": 29419,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_europe.jpg",
-   "bytes": 19295,
+   "bytes": 19326,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_latin_america.jpg",
-   "bytes": 25750,
+   "bytes": 25796,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_north_africa.jpg",
-   "bytes": 29088,
+   "bytes": 29127,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_north_america.jpg",
-   "bytes": 30030,
+   "bytes": 30044,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_oceania.jpg",
-   "bytes": 30887,
+   "bytes": 30914,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_russia_regional.jpg",
-   "bytes": 31877,
+   "bytes": 31944,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_south_asia.jpg",
-   "bytes": 24053,
+   "bytes": 24067,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_southeast_asia.jpg",
-   "bytes": 24686,
+   "bytes": 24697,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_southern_africa.jpg",
-   "bytes": 28649,
+   "bytes": 28685,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_west_africa.jpg",
-   "bytes": 29839,
+   "bytes": 29865,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/reg_west_asia.jpg",
-   "bytes": 26313,
+   "bytes": 26351,
    "description": "Stacked-map image"
   },
   {
-   "path": "results/figures/stacks/sheet_eurasia.jpg",
-   "bytes": 560681,
-   "description": "Stacked-map image"
+   "path": "results/figures/stacks/sheet_other_layouts.jpg",
+   "bytes": 482793,
+   "description": "Contact sheet of every modern map in another layout"
   },
   {
-   "path": "results/figures/stacks/sheet_nonstandard.jpg",
-   "bytes": 479285,
-   "description": "Stacked-map image"
+   "path": "results/figures/stacks/sheet_russian_centred.jpg",
+   "bytes": 564394,
+   "description": "Contact sheet of every Russian-centred map"
   },
   {
    "path": "results/figures/stacks/sheet_size.jpg",
-   "bytes": 401194,
+   "bytes": 401341,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/size.jpg",
-   "bytes": 33309,
+   "bytes": 33243,
    "description": "Stacked-map image"
   },
   {
    "path": "results/figures/stacks/southup.jpg",
-   "bytes": 25592,
+   "bytes": 24177,
    "description": "Stacked-map image"
+  },
+  {
+   "path": "results/historical_layouts.csv",
+   "bytes": 15103,
+   "description": "Hand-coded layout of the 59 historical maps"
   },
   {
    "path": "results/images.csv",
