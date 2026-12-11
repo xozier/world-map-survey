@@ -1,0 +1,231 @@
+{
+ "local_vs_speakers_m": [
+  -0.161,
+  0.0983
+ ],
+ "nworld_vs_speakers_m": [
+  0.467,
+  0.0
+ ],
+ "eurasia_vs_speakers_m": [
+  -0.192,
+  0.0491
+ ],
+ "local_vs_gdp_usd": [
+  -0.015,
+  0.87518
+ ],
+ "nworld_vs_gdp_usd": [
+  0.256,
+  0.000994
+ ],
+ "eurasia_vs_gdp_usd": [
+  -0.286,
+  0.0029
+ ],
+ "local_vs_gdp_pc": [
+  0.147,
+  0.13141
+ ],
+ "nworld_vs_gdp_pc": [
+  0.247,
+  0.001509
+ ],
+ "eurasia_vs_gdp_pc": [
+  -0.129,
+  0.1887
+ ],
+ "local_median": 0.75,
+ "local_by_status": {
+  "minority": 0.6,
+  "national": 0.769
+ },
+ "local_by_oecd": {
+  "false": 0.69,
+  "true": 0.782
+ },
+ "top_local": [
+  {
+   "lang": "Dhivehi",
+   "local_share": 1.0,
+   "n_world": 6
+  },
+  {
+   "lang": "Breton",
+   "local_share": 1.0,
+   "n_world": 13
+  },
+  {
+   "lang": "Finnish",
+   "local_share": 0.94,
+   "n_world": 17
+  },
+  {
+   "lang": "Afrikaans",
+   "local_share": 0.94,
+   "n_world": 17
+  },
+  {
+   "lang": "Welsh",
+   "local_share": 0.94,
+   "n_world": 17
+  },
+  {
+   "lang": "Japanese",
+   "local_share": 0.94,
+   "n_world": 17
+  },
+  {
+   "lang": "English (Canada)",
+   "local_share": 0.94,
+   "n_world": 16
+  },
+  {
+   "lang": "Hungarian",
+   "local_share": 0.94,
+   "n_world": 16
+  },
+  {
+   "lang": "Romanian",
+   "local_share": 0.94,
+   "n_world": 16
+  },
+  {
+   "lang": "Lithuanian",
+   "local_share": 0.93,
+   "n_world": 15
+  }
+ ],
+ "least_local": [
+  {
+   "lang": "Arabic",
+   "local_share": 0.0,
+   "n_world": 14
+  },
+  {
+   "lang": "Faroese",
+   "local_share": 0.0,
+   "n_world": 12
+  },
+  {
+   "lang": "Moroccan Arabic (Darija)",
+   "local_share": 0.14,
+   "n_world": 14
+  },
+  {
+   "lang": "Indonesian",
+   "local_share": 0.14,
+   "n_world": 14
+  },
+  {
+   "lang": "Assamese",
+   "local_share": 0.15,
+   "n_world": 13
+  },
+  {
+   "lang": "Icelandic",
+   "local_share": 0.21,
+   "n_world": 14
+  },
+  {
+   "lang": "Spanish",
+   "local_share": 0.24,
+   "n_world": 17
+  },
+  {
+   "lang": "Javanese",
+   "local_share": 0.25,
+   "n_world": 16
+  },
+  {
+   "lang": "Bosnian",
+   "local_share": 0.25,
+   "n_world": 12
+  },
+  {
+   "lang": "Amharic",
+   "local_share": 0.25,
+   "n_world": 8
+  }
+ ],
+ "nworld_by_status": {
+  "minority": 3.0,
+  "national": 13.0
+ },
+ "zero_world_langs": [
+  "Buryat",
+  "Ossetian",
+  "Syriac/Aramaic (Assyrian)",
+  "Corsican",
+  "Amazigh/Berber (Kabyle)",
+  "Tamazight (Tifinagh)",
+  "Wolof",
+  "Sango",
+  "Xhosa",
+  "Greenlandic",
+  "Cherokee",
+  "Navajo",
+  "Cree",
+  "Quechua",
+  "Nahuatl",
+  "Maya (Yucatec)",
+  "Aymara",
+  "Mapudungun",
+  "M\u0101ori",
+  "Samoan",
+  "Tok Pisin",
+  "Chamorro",
+  "Tahitian",
+  "Marshallese",
+  "Cook Islands M\u0101ori"
+ ],
+ "oecd_nat": {
+  "false": {
+   "n": 70,
+   "langs_any": 9,
+   "share": 0.03184713375796178,
+   "eur": 0.08121019108280254,
+   "kids": 0.10987261146496816
+  },
+  "true": {
+   "n": 31,
+   "langs_any": 5,
+   "share": 0.05919661733615222,
+   "eur": 0.008456659619450317,
+   "kids": 0.1945031712473573
+  }
+ },
+ "kids_by_continent": {
+  "AF": 0.215,
+  "AS": 0.093,
+  "EU": 0.155,
+  "OC": 0.045,
+  "SA": 0.08
+ },
+ "kids_by_oecd": {
+  "false": 0.11,
+  "true": 0.223
+ },
+ "projdebate_by_continent": {
+  "AF": {
+   "sum": 13,
+   "mean": 0.1
+  },
+  "AS": {
+   "sum": 21,
+   "mean": 0.038
+  },
+  "EU": {
+   "sum": 16,
+   "mean": 0.027
+  },
+  "OC": {
+   "sum": 1,
+   "mean": 0.023
+  },
+  "SA": {
+   "sum": 0,
+   "mean": 0.0
+  }
+ }
+}

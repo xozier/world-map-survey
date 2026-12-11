@@ -1,0 +1,165 @@
+region,language,google_hl,google_gl,query,meaning,translation_check
+East Asia,Korean,ko,KR,세계지도,world map,ok
+East Asia,Japanese,ja,JP,世界地図,world map,ok
+East Asia,Chinese (Simplified),zh-CN,CN,世界地图,world map,ok
+East Asia,Chinese (Traditional),zh-TW,TW,世界地圖,world map,ok
+East Asia,Mongolian,mn,MN,дэлхийн газрын зураг,world map,ok
+East Asia,Tibetan,bo,CN,འཛམ་གླིང་ས་ཁྲ།,world map,check
+Southeast Asia,Vietnamese,vi,VN,bản đồ thế giới,world map,ok
+Southeast Asia,Thai,th,TH,แผนที่โลก,world map,ok
+Southeast Asia,Khmer,km,KH,ផែនទីពិភពលោក,world map,ok
+Southeast Asia,Lao,lo,LA,ແຜນທີ່ໂລກ,world map,ok
+Southeast Asia,Burmese,my,MM,ကမ္ဘာ့မြေပုံ,world map,ok
+Southeast Asia,Indonesian,id,ID,peta dunia,world map,ok
+Southeast Asia,Tagalog,tl,PH,mapa ng mundo,world map,ok
+Southeast Asia,Malay,ms,MY,peta dunia,world map,ok
+Southeast Asia,Javanese,jw,ID,peta donya,world map,check
+Southeast Asia,Sundanese,su,ID,peta dunya,world map,check
+Southeast Asia,Cebuano,ceb,PH,mapa sa kalibutan,world map,check
+Southeast Asia,Hmong,hmn,LA,daim ntawv qhia ntiaj teb,world map,check
+Southeast Asia,Tetum,tet,TL,mapa mundu,world map,check
+South Asia,Hindi,hi,IN,विश्व का मानचित्र,world map,ok
+South Asia,Bengali,bn,BD,বিশ্ব মানচিত্র,world map,ok
+South Asia,Tamil,ta,IN,உலக வரைபடம்,world map,ok
+South Asia,Sinhala,si,LK,ලෝක සිතියම,world map,ok
+South Asia,Nepali,ne,NP,विश्वको नक्सा,world map,ok
+South Asia,Urdu,ur,PK,دنیا کا نقشہ,world map,ok
+South Asia,Punjabi,pa,IN,ਵਿਸ਼ਵ ਦਾ ਨਕਸ਼ਾ,world map,check
+South Asia,Gujarati,gu,IN,વિશ્વનો નકશો,world map,check
+South Asia,Marathi,mr,IN,जगाचा नकाशा,world map,ok
+South Asia,Telugu,te,IN,ప్రపంచ పటం,world map,ok
+South Asia,Kannada,kn,IN,ವಿಶ್ವ ಭೂಪಟ,world map,check
+South Asia,Malayalam,ml,IN,ലോക ഭൂപടം,world map,ok
+South Asia,Odia,or,IN,ବିଶ୍ୱ ମାନଚିତ୍ର,world map,check
+South Asia,Assamese,as,IN,বিশ্বৰ মানচিত্ৰ,world map,check
+South Asia,Dzongkha,dz,BT,འཛམ་གླིང་ས་ཁྲ།,world map,check
+South Asia,Dhivehi,dv,MV,ދުނިޔޭގެ ޗާޓު,world map,check
+Central Asia,Kazakh,kk,KZ,әлем картасы,world map,ok
+Central Asia,Uzbek,uz,UZ,dunyo xaritasi,world map,ok
+Central Asia,Kyrgyz,ky,KG,дүйнөнүн картасы,world map,ok
+Central Asia,Tajik,tg,TJ,харитаи ҷаҳон,world map,ok
+Central Asia,Uyghur,ug,CN,دۇنيا خەرىتىسى,world map,check
+Central Asia,Turkmen,tk,TM,dünýä kartasy,world map,check
+Russia (regional),Tatar,tt,RU,дөнья картасы,world map,check
+Russia (regional),Bashkir,ba,RU,донъя картаһы,world map,check
+Russia (regional),Chechen,ce,RU,дуьненан карта,world map,check
+Russia (regional),Sakha (Yakut),sah,RU,аан дойду картата,world map,check
+Russia (regional),Buryat,bua,RU,дэлхэйн карта,world map,check
+Russia (regional),Chuvash,cv,RU,тĕнче карти,world map,check
+Caucasus,Georgian,ka,GE,მსოფლიო რუკა,world map,ok
+Caucasus,Armenian,hy,AM,աշխարհի քարտեզ,world map,ok
+Caucasus,Azerbaijani,az,AZ,dünya xəritəsi,world map,ok
+Caucasus,Ossetian,os,RU,дунейы карт,world map,check
+West Asia,Persian,fa,IR,نقشه جهان,world map,ok
+West Asia,Pashto,ps,AF,د نړۍ نقشه,world map,ok
+West Asia,Arabic,ar,SA,خريطة العالم,world map,ok
+West Asia,Hebrew,iw,IL,מפת העולם,world map,ok
+West Asia,Turkish,tr,TR,dünya haritası,world map,ok
+West Asia,Kurdish (Kurmanji),ku,TR,nexşeya cîhanê,world map,ok
+West Asia,Syriac/Aramaic (Assyrian),syr,IQ,ܡܦܐ ܕܥܠܡܐ,world map,check
+Europe,Russian,ru,RU,карта мира,world map,ok
+Europe,Ukrainian,uk,UA,карта світу,world map,ok
+Europe,Polish,pl,PL,mapa świata,world map,ok
+Europe,German,de,DE,Weltkarte,world map,ok
+Europe,French,fr,FR,carte du monde,world map,ok
+Europe,Spanish,es,ES,mapa del mundo,world map,ok
+Europe,Italian,it,IT,mappa del mondo,world map,ok
+Europe,Greek,el,GR,παγκόσμιος χάρτης,world map,ok
+Europe,Hungarian,hu,HU,világtérkép,world map,ok
+Europe,Finnish,fi,FI,maailmankartta,world map,ok
+Europe,Estonian,et,EE,maailmakaart,world map,ok
+Europe,Icelandic,is,IS,heimskort,world map,ok
+Europe,Basque,eu,ES,munduko mapa,world map,ok
+Europe,Welsh,cy,GB,map o'r byd,world map,ok
+Europe,Irish,ga,IE,léarscáil an domhain,world map,ok
+Europe,Albanian,sq,AL,harta e botës,world map,ok
+Europe,Maltese,mt,MT,mappa tad-dinja,world map,ok
+Europe,Portuguese (Portugal),pt-PT,PT,mapa-mundo,world map,ok
+Europe,Dutch,nl,NL,wereldkaart,world map,ok
+Europe,Swedish,sv,SE,världskarta,world map,ok
+Europe,Norwegian,no,NO,verdenskart,world map,ok
+Europe,Danish,da,DK,verdenskort,world map,ok
+Europe,Faroese,fo,FO,heimskort,world map,check
+Europe,Northern Sámi,se,NO,máilmmikárta,world map,check
+Europe,Latvian,lv,LV,pasaules karte,world map,ok
+Europe,Lithuanian,lt,LT,pasaulio žemėlapis,world map,ok
+Europe,Belarusian,be,BY,карта свету,world map,ok
+Europe,Czech,cs,CZ,mapa světa,world map,ok
+Europe,Slovak,sk,SK,mapa sveta,world map,ok
+Europe,Slovenian,sl,SI,zemljevid sveta,world map,ok
+Europe,Croatian,hr,HR,karta svijeta,world map,ok
+Europe,Serbian,sr,RS,мапа света,world map,ok
+Europe,Bosnian,bs,BA,karta svijeta,world map,ok
+Europe,Macedonian,mk,MK,карта на светот,world map,ok
+Europe,Bulgarian,bg,BG,карта на света,world map,ok
+Europe,Romanian,ro,RO,harta lumii,world map,ok
+Europe,Catalan,ca,ES,mapa del món,world map,ok
+Europe,Galician,gl,ES,mapa do mundo,world map,ok
+Europe,Breton,br,FR,kartenn ar bed,world map,check
+Europe,Corsican,co,FR,carta di u mondu,world map,check
+Europe,Luxembourgish,lb,LU,Weltkaart,world map,check
+Europe,Romansh,rm,CH,charta dal mund,world map,check
+Europe,West Frisian,fy,NL,wrâldkaart,world map,check
+Europe,Scottish Gaelic,gd,GB,mapa an t-saoghail,world map,check
+Europe,Yiddish,yi,IL,וועלט מאַפּע,world map,check
+North Africa,Arabic (Egypt),ar,EG,خريطة العالم للاطفال,world map for kids,ok
+North Africa,Amazigh/Berber (Kabyle),kab,DZ,takarḍa n umaḍal,world map,check
+North Africa,Moroccan Arabic (Darija),ar,MA,خريطة العالم بالدارجة,world map,check
+North Africa,Tamazight (Tifinagh),zgh,MA,ⵜⴰⴽⴰⵔⴹⴰ ⵏ ⵓⵎⴰⴹⴰⵍ,world map,check
+East Africa,Amharic,am,ET,የዓለም ካርታ,world map,ok
+East Africa,Somali,so,SO,khariidadda adduunka,world map,ok
+East Africa,Swahili,sw,KE,ramani ya dunia,world map,ok
+East Africa,Tigrinya,ti,ER,ካርታ ዓለም,world map,check
+East Africa,Oromo,om,ET,kaartaa addunyaa,world map,check
+East Africa,Kinyarwanda,rw,RW,ikarita y'isi,world map,check
+East Africa,Kirundi,rn,BI,ikarata y'isi,world map,check
+East Africa,Luganda,lg,UG,maapu y'ensi,world map,check
+West Africa,Hausa,ha,NG,taswirar duniya,world map,ok
+West Africa,Yoruba,yo,NG,maapu agbaye,world map,ok
+West Africa,Wolof,wo,SN,kartu àddina,world map,check
+West Africa,Igbo,ig,NG,maapụ ụwa,world map,check
+West Africa,Twi (Akan),ak,GH,wiase mfonini,world map,check
+West Africa,Fula,ff,SN,kartal aduna,world map,check
+West Africa,Bambara,bm,ML,diɲɛ karti,world map,check
+Central Africa,Lingala,ln,CD,karti ya mokili,world map,check
+Central Africa,Sango,sg,CF,kartu ti dunia,world map,check
+Southern Africa,Zulu,zu,ZA,imephu yomhlaba,world map,ok
+Southern Africa,Afrikaans,af,ZA,wêreldkaart,world map,ok
+Southern Africa,Malagasy,mg,MG,sarintanin'izao tontolo izao,world map,ok
+Southern Africa,Shona,sn,ZW,mepu yenyika,world map,check
+Southern Africa,Xhosa,xh,ZA,imaphu yehlabathi,world map,check
+Southern Africa,Sesotho,st,LS,mmapa wa lefatshe,world map,check
+Southern Africa,Setswana,tn,BW,mmapa wa lefatshe,world map,check
+Southern Africa,Chichewa,ny,MW,mapu a dziko lapansi,world map,check
+North America,English (US),en,US,world map for kids,world map for kids,ok
+North America,English (Canada),en,CA,world map classroom,world map,ok
+North America,Inuktitut,iu,CA,ᓄᓇᕐᔪᐊᑉ ᓄᓇᙳᐊᖓ,world map,check
+North America,Greenlandic,kl,GL,silarsuup nunap assinga,world map,check
+North America,Cherokee,chr,US,ᎡᎶᎯ ᏗᏎᎯᎯ,world map,check
+North America,Navajo,nv,US,yáʼákʼeh nahasdzáán bee naltsoos,world map,check
+North America,Cree,cr,CA,ᐊᐢᑭᕀ ᒪᓯᓇᐦᐃᑫᐏᓐ,world map,check
+Latin America,Spanish (Mexico),es,MX,mapamundi para niños,world map for kids,ok
+Latin America,Portuguese (Brazil),pt-BR,BR,mapa-múndi,world map,ok
+Latin America,Quechua,qu,PE,pachap mapan,world map,check
+Latin America,Guarani,gn,PY,yvy mapa,world map,check
+Latin America,Haitian Creole,ht,HT,kat mond lan,world map,ok
+Latin America,Nahuatl,nah,MX,tlalticpac amatl,world map,check
+Latin America,Maya (Yucatec),yua,MX,u mapa yóok'ol kaab,world map,check
+Latin America,Aymara,ay,BO,uraqpacha mapa,world map,check
+Latin America,Mapudungun,arn,CL,mapu wenu mapa,world map,check
+Latin America,Papiamento,pap,CW,mapa di mundu,world map,check
+Latin America,Spanish (Argentina),es,AR,planisferio,world map,ok
+Latin America,Spanish (Chile),es,CL,mapamundi centrado en el Pacífico,Pacific-centred world map,ok
+Oceania,English (Australia),en,AU,world map,world map,ok
+Oceania,Māori,mi,NZ,mahere o te ao,world map,ok
+Oceania,Samoan,sm,WS,faafanua o le lalolagi,world map,check
+Oceania,Tongan,to,TO,mape 'o e māmani,world map,check
+Oceania,Hawaiian,haw,US,palapala honua,world map,check
+Oceania,Tok Pisin,tpi,PG,map bilong graun,world map,check
+Oceania,Fijian,fj,FJ,mape ni vuravura,world map,check
+Oceania,Bislama,bi,VU,map blong wol,world map,check
+Oceania,Chamorro,ch,GU,mapan i tano',world map,check
+Oceania,Tahitian,ty,PF,hoho'a fenua o te ao,world map,check
+Oceania,Marshallese,mh,MH,mab in lal,world map,check
+Oceania,Cook Islands Māori,rar,CK,mapu o te ao,world map,check
+Antarctica/Polar,English (research),en,AQ,Antarctica centered world map,(polar check),ok

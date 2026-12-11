@@ -1,0 +1,22 @@
+# World map survey (163 languages)
+
+> Google Images top-18 results for "world map" in 163 languages (Dec 2026), hand-coded. 2,934 images: 1,439 whole-world maps, 716 partial (excluded), 59 historical (kept apart), 720 not maps. Centre longitude measured for 838 maps. 4.0% of whole-world maps use a layout other than the Greenwich layout, almost all Pacific-centred maps in East Asia (median 151°E). Russian-language maps are centred at ~39°E.
+
+Start with AGENTS.md. Use neutral wording: "Greenwich layout" / "other layout" / "south-up" / "Russian-centred"; never "standard".
+
+## Docs
+- [AGENTS.md](AGENTS.md): structure, rules, join keys, how to re-run
+- [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md): every column
+- [docs/FINDINGS.md](docs/FINDINGS.md): all headline numbers
+- [docs/METHOD.md](docs/METHOD.md), [docs/CODING_SCHEME.md](docs/CODING_SCHEME.md), [docs/TERMINOLOGY.md](docs/TERMINOLOGY.md), [docs/NEXT_HISTORICAL.md](docs/NEXT_HISTORICAL.md)
+
+## Data
+- [results/images.csv](results/images.csv): one row per image (id = "lang_index.rank0")
+- [results/langs.csv](results/langs.csv): one row per language search
+- [results/stats.json](results/stats.json), [results/models.json](results/models.json)
+- [manifest.json](manifest.json): every file with a description
+- Thumbnails: pipeline/thumbs/{lang:03d}_{rank0:02d}.jpg (see pipeline/meta.json for exact names)
+
+## Pages
+- [index.html](index.html): full report
+- [gallery.html](gallery.html): all thumbnails by language

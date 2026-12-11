@@ -1,0 +1,198 @@
+[
+ [
+  "all.jpg",
+  "Every whole-world map",
+  1166
+ ],
+ [
+  "reg_east_asia.jpg",
+  "East Asia",
+  65
+ ],
+ [
+  "reg_southeast_asia.jpg",
+  "Southeast Asia",
+  122
+ ],
+ [
+  "reg_south_asia.jpg",
+  "South Asia",
+  136
+ ],
+ [
+  "reg_central_asia.jpg",
+  "Central Asia",
+  56
+ ],
+ [
+  "reg_russia_regional.jpg",
+  "Russia (regional)",
+  11
+ ],
+ [
+  "reg_caucasus.jpg",
+  "Caucasus",
+  43
+ ],
+ [
+  "reg_west_asia.jpg",
+  "West Asia",
+  41
+ ],
+ [
+  "reg_europe.jpg",
+  "Europe",
+  473
+ ],
+ [
+  "reg_north_africa.jpg",
+  "North Africa",
+  24
+ ],
+ [
+  "reg_east_africa.jpg",
+  "East Africa",
+  40
+ ],
+ [
+  "reg_west_africa.jpg",
+  "West Africa",
+  10
+ ],
+ [
+  "reg_southern_africa.jpg",
+  "Southern Africa",
+  23
+ ],
+ [
+  "reg_north_america.jpg",
+  "North America",
+  33
+ ],
+ [
+  "reg_latin_america.jpg",
+  "Latin America",
+  65
+ ],
+ [
+  "reg_oceania.jpg",
+  "Oceania",
+  24
+ ],
+ [
+  "band_greenwich.jpg",
+  "Centred near Greenwich",
+  1012
+ ],
+ [
+  "band_pacific.jpg",
+  "Pacific-centred",
+  42
+ ],
+ [
+  "band_eurasia-shifted.jpg",
+  "Centred east of Europe",
+  60
+ ],
+ [
+  "southup.jpg",
+  "Upside-down maps",
+  2
+ ],
+ [
+  "kids.jpg",
+  "Kids' maps",
+  193
+ ],
+ [
+  "size.jpg",
+  "Size-debate maps",
+  32
+ ],
+ [
+  "oecd.jpg",
+  "OECD countries",
+  463
+ ],
+ [
+  "nonoecd.jpg",
+  "Non-OECD countries",
+  703
+ ],
+ [
+  "cmp_ea_eu.jpg",
+  "East Asia vs Europe",
+  [
+   65,
+   473
+  ]
+ ],
+ [
+  "cmp_kcj.jpg",
+  "Korea vs China vs Japan",
+  [
+   13,
+   28,
+   11
+  ]
+ ],
+ [
+  "cmp_us_uk_au.jpg",
+  "US vs UK vs Australia",
+  [
+   17,
+   23,
+   12
+  ]
+ ],
+ [
+  "cmp_ru_west.jpg",
+  "Russia vs Germany/France",
+  [
+   12,
+   32
+  ]
+ ],
+ [
+  "cmp_postsoviet_west.jpg",
+  "Former USSR vs Western Europe",
+  [
+   170,
+   131
+  ]
+ ],
+ [
+  "cmp_arab_persian_turkish.jpg",
+  "Arabic vs Persian vs Turkish",
+  [
+   33,
+   10,
+   8
+  ]
+ ],
+ [
+  "cmp_spanish.jpg",
+  "Spain vs Latin America",
+  [
+   15,
+   44,
+   12
+  ]
+ ],
+ [
+  "cmp_india_sea.jpg",
+  "South vs Southeast Asia",
+  [
+   136,
+   122
+  ]
+ ],
+ [
+  "cmp_africa_eu.jpg",
+  "Africa vs Europe",
+  [
+   97,
+   473
+  ]
+ ]
+]

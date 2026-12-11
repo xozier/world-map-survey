@@ -1,0 +1,583 @@
+{
+ "n_searches": 163,
+ "n_images": 2934,
+ "class_counts": {
+  "W": 1439,
+  "X": 720,
+  "P": 716,
+  "H": 59
+ },
+ "n_world": 1439,
+ "langs_with_world": 138,
+ "langs_with_world5": 106,
+ "langs_any_nonstd_strict": 22,
+ "langs_any_nonstd_broad": 56,
+ "L5_any_strict": 19,
+ "L5_n": 106,
+ "L5_any_broad": 46,
+ "pooled_strict": 0.03961084086170952,
+ "pooled_broad": 0.07505211952744961,
+ "band_counts": {
+  "Greenwich": 1274,
+  "Eurasia-shifted": 60,
+  "NaN": 53,
+  "Pacific": 51,
+  "Americas": 1
+ },
+ "n_southup": 2,
+ "special_counts": {
+  "projection comparison": 39,
+  "equal-area": 10,
+  "ocean/polar": 4,
+  "cartogram": 2,
+  "two hemispheres": 2,
+  "vertical": 1
+ },
+ "n_with_centre": 838,
+ "by_region": [
+  {
+   "reg": "Caucasus",
+   "n": 4,
+   "world": 48,
+   "strict": 0,
+   "broad": 1,
+   "eurasia": 10,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.021,
+   "eurasia_share": 0.208
+  },
+  {
+   "reg": "Central Africa",
+   "n": 2,
+   "world": 1,
+   "strict": 0,
+   "broad": 0,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.0,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "Central Asia",
+   "n": 6,
+   "world": 61,
+   "strict": 2,
+   "broad": 2,
+   "eurasia": 24,
+   "pacific": 2,
+   "langs_any": 2,
+   "strict_share": 0.033,
+   "broad_share": 0.033,
+   "eurasia_share": 0.393
+  },
+  {
+   "reg": "East Africa",
+   "n": 8,
+   "world": 51,
+   "strict": 0,
+   "broad": 8,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.157,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "East Asia",
+   "n": 6,
+   "world": 78,
+   "strict": 37,
+   "broad": 38,
+   "eurasia": 3,
+   "pacific": 36,
+   "langs_any": 4,
+   "strict_share": 0.474,
+   "broad_share": 0.487,
+   "eurasia_share": 0.038
+  },
+  {
+   "reg": "Europe",
+   "n": 45,
+   "world": 594,
+   "strict": 4,
+   "broad": 19,
+   "eurasia": 17,
+   "pacific": 2,
+   "langs_any": 4,
+   "strict_share": 0.007,
+   "broad_share": 0.032,
+   "eurasia_share": 0.029
+  },
+  {
+   "reg": "Latin America",
+   "n": 12,
+   "world": 77,
+   "strict": 0,
+   "broad": 0,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.0,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "North Africa",
+   "n": 4,
+   "world": 31,
+   "strict": 1,
+   "broad": 1,
+   "eurasia": 0,
+   "pacific": 1,
+   "langs_any": 1,
+   "strict_share": 0.032,
+   "broad_share": 0.032,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "North America",
+   "n": 7,
+   "world": 35,
+   "strict": 0,
+   "broad": 0,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.0,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "Oceania",
+   "n": 12,
+   "world": 34,
+   "strict": 0,
+   "broad": 0,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.0,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "Russia (regional)",
+   "n": 6,
+   "world": 15,
+   "strict": 0,
+   "broad": 1,
+   "eurasia": 3,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.067,
+   "eurasia_share": 0.2
+  },
+  {
+   "reg": "South Asia",
+   "n": 16,
+   "world": 165,
+   "strict": 3,
+   "broad": 14,
+   "eurasia": 0,
+   "pacific": 2,
+   "langs_any": 3,
+   "strict_share": 0.018,
+   "broad_share": 0.085,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "Southeast Asia",
+   "n": 13,
+   "world": 146,
+   "strict": 6,
+   "broad": 12,
+   "eurasia": 2,
+   "pacific": 6,
+   "langs_any": 4,
+   "strict_share": 0.041,
+   "broad_share": 0.082,
+   "eurasia_share": 0.014
+  },
+  {
+   "reg": "Southern Africa",
+   "n": 8,
+   "world": 28,
+   "strict": 2,
+   "broad": 3,
+   "eurasia": 1,
+   "pacific": 0,
+   "langs_any": 2,
+   "strict_share": 0.071,
+   "broad_share": 0.107,
+   "eurasia_share": 0.036
+  },
+  {
+   "reg": "West Africa",
+   "n": 7,
+   "world": 19,
+   "strict": 0,
+   "broad": 4,
+   "eurasia": 0,
+   "pacific": 0,
+   "langs_any": 0,
+   "strict_share": 0.0,
+   "broad_share": 0.211,
+   "eurasia_share": 0.0
+  },
+  {
+   "reg": "West Asia",
+   "n": 7,
+   "world": 56,
+   "strict": 2,
+   "broad": 5,
+   "eurasia": 0,
+   "pacific": 2,
+   "langs_any": 2,
+   "strict_share": 0.036,
+   "broad_share": 0.089,
+   "eurasia_share": 0.0
+  }
+ ],
+ "popw_strict": 0.11433507032342681,
+ "popw_pacific": 0.11327057155516083,
+ "spw_strict": 0.056323202035993884,
+ "unw_strict_L5": 0.03513039864316223,
+ "by_rank": {
+  "(0, 3]": 0.041,
+  "(3, 6]": 0.02,
+  "(6, 9]": 0.033,
+  "(9, 12]": 0.038,
+  "(12, 15]": 0.063,
+  "(15, 18]": 0.045
+ },
+ "first_rank_median": 11.5,
+ "kids_share": {
+  "kids_n": 225,
+  "kids_strict": 0.03111111111111111,
+  "nonkids_strict": 0.04118616144975288
+ },
+ "eastasia_kids": {
+  "kids_n": 11,
+  "kids_pac": 0.6363636363636364,
+  "nonkids_pac": 0.43283582089552236
+ },
+ "models": {
+  "log_sp": {
+   "coef": 0.752,
+   "or_": 2.12,
+   "p": 0.0005
+  },
+  "log_gdp": {
+   "coef": 1.295,
+   "or_": 3.65,
+   "p": 0.0004
+  },
+  "log_gdppc": {
+   "coef": 0.611,
+   "or_": 1.84,
+   "p": 0.0884
+  },
+  "oecd": {
+   "coef": 0.473,
+   "or_": 1.6,
+   "p": 0.5129
+  },
+  "national": {
+   "coef": 0.51,
+   "or_": 1.67,
+   "p": 0.3622
+  },
+  "asia": {
+   "coef": 2.836,
+   "or_": 17.05,
+   "p": 0.0
+  },
+  "multi": {
+   "Intercept": {
+    "coef": -24.979,
+    "or_": 0.0,
+    "p": 0.0
+   },
+   "log_gdp": {
+    "coef": 1.433,
+    "or_": 4.19,
+    "p": 0.0
+   },
+   "oecd": {
+    "coef": 1.772,
+    "or_": 5.88,
+    "p": 0.0098
+   },
+   "national": {
+    "coef": 1.279,
+    "or_": 3.59,
+    "p": 0.0117
+   },
+   "asia": {
+    "coef": 4.056,
+    "or_": 57.74,
+    "p": 0.0
+   }
+  },
+  "multi_excl_EA": {
+   "Intercept": {
+    "coef": -13.068,
+    "or_": 0.0,
+    "p": 0.0001
+   },
+   "log_gdp": {
+    "coef": 0.778,
+    "or_": 2.18,
+    "p": 0.005
+   },
+   "oecd": {
+    "coef": -1.233,
+    "or_": 0.29,
+    "p": 0.04
+   }
+  },
+  "spearman": {
+   "speakers_m": [
+    0.248,
+    0.0103
+   ],
+   "gdp_usd": [
+    0.288,
+    0.0028
+   ],
+   "gdp_pc": [
+    0.011,
+    0.9099
+   ],
+   "home_lon": [
+    0.275,
+    0.0044
+   ]
+  },
+  "oecd_table": {
+   "false": {
+    "false": 820,
+    "true": 562
+   },
+   "true": {
+    "false": 28,
+    "true": 29
+   }
+  },
+  "oecd_fisher": [
+   1.5111845449923742,
+   0.13224036290220934
+  ],
+  "oecd_rates": {
+   "false": 0.033,
+   "true": 0.049
+  },
+  "status_rates": {
+   "minority": 0.027,
+   "national": 0.044
+  },
+  "continent_rates": {
+   "AF": {
+    "n": 130,
+    "rate": 0.023
+   },
+   "AS": {
+    "n": 547,
+    "rate": 0.091
+   },
+   "EU": {
+    "n": 599,
+    "rate": 0.007
+   },
+   "NA": {
+    "n": 69,
+    "rate": 0.0
+   },
+   "OC": {
+    "n": 44,
+    "rate": 0.0
+   },
+   "SA": {
+    "n": 50,
+    "rate": 0.0
+   }
+  },
+  "eurasia_by_lang": [
+   {
+    "lang": "Kyrgyz",
+    "n_world": 11,
+    "n_eurasia": 7
+   },
+   {
+    "lang": "Uzbek",
+    "n_world": 12,
+    "n_eurasia": 6
+   },
+   {
+    "lang": "Russian",
+    "n_world": 13,
+    "n_eurasia": 6
+   },
+   {
+    "lang": "Azerbaijani",
+    "n_world": 15,
+    "n_eurasia": 6
+   },
+   {
+    "lang": "Kazakh",
+    "n_world": 16,
+    "n_eurasia": 5
+   },
+   {
+    "lang": "Tajik",
+    "n_world": 7,
+    "n_eurasia": 4
+   },
+   {
+    "lang": "Belarusian",
+    "n_world": 15,
+    "n_eurasia": 4
+   },
+   {
+    "lang": "Latvian",
+    "n_world": 15,
+    "n_eurasia": 3
+   },
+   {
+    "lang": "Mongolian",
+    "n_world": 13,
+    "n_eurasia": 3
+   },
+   {
+    "lang": "Cebuano",
+    "n_world": 7,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Turkmen",
+    "n_world": 12,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Ukrainian",
+    "n_world": 12,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Armenian",
+    "n_world": 18,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Georgian",
+    "n_world": 15,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Sakha (Yakut)",
+    "n_world": 2,
+    "n_eurasia": 2
+   },
+   {
+    "lang": "Tatar",
+    "n_world": 7,
+    "n_eurasia": 1
+   },
+   {
+    "lang": "Lithuanian",
+    "n_world": 15,
+    "n_eurasia": 1
+   },
+   {
+    "lang": "Macedonian",
+    "n_world": 15,
+    "n_eurasia": 1
+   },
+   {
+    "lang": "Malagasy",
+    "n_world": 3,
+    "n_eurasia": 1
+   }
+  ]
+ },
+ "selfcentre": {
+  "n": 838,
+  "median_d_home": 29.873016419263422,
+  "median_d_gw": 7.0
+ },
+ "nonstd_with_centre": 32,
+ "nonstd_home_within30": 13,
+ "nonstd_home_30_60": 10,
+ "nonstd_home_gt60": 9,
+ "other_centred": [
+  {
+   "id": "0.11",
+   "lang": "Korean",
+   "centre": -98.0,
+   "home_lon": 127.5,
+   "band": "Americas"
+  },
+  {
+   "id": "26.13",
+   "lang": "Gujarati",
+   "centre": 148.0,
+   "home_lon": 83.7,
+   "band": "Pacific"
+  },
+  {
+   "id": "30.1",
+   "lang": "Malayalam",
+   "centre": 150.0,
+   "home_lon": 83.7,
+   "band": "Pacific"
+  },
+  {
+   "id": "35.14",
+   "lang": "Kazakh",
+   "centre": 150.0,
+   "home_lon": 65.1,
+   "band": "Pacific"
+  },
+  {
+   "id": "53.15",
+   "lang": "Arabic",
+   "centre": 155.0,
+   "home_lon": 44.1,
+   "band": "Pacific"
+  },
+  {
+   "id": "55.0",
+   "lang": "Turkish",
+   "centre": 150.0,
+   "home_lon": 35.0,
+   "band": "Pacific"
+  },
+  {
+   "id": "94.15",
+   "lang": "Catalan",
+   "centre": 153.0,
+   "home_lon": -4.4,
+   "band": "Pacific"
+  },
+  {
+   "id": "98.6",
+   "lang": "Luxembourgish",
+   "centre": -180.0,
+   "home_lon": 6.0,
+   "band": "Pacific"
+  },
+  {
+   "id": "105.11",
+   "lang": "Moroccan Arabic (Darija)",
+   "centre": 155.0,
+   "home_lon": -9.5,
+   "band": "Pacific"
+  }
+ ]
+}

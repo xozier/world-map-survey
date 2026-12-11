@@ -1,0 +1,853 @@
+{
+ "name": "world-map-survey",
+ "site": "https://xozier.github.io/world-map-survey/",
+ "raw_base": "https://raw.githubusercontent.com/xozier/world-map-survey/main/",
+ "start_here": "AGENTS.md",
+ "thumbnails": {
+  "count": 2934,
+  "pattern": "pipeline/thumbs/{lang_index:03d}_{rank0:02d}.(jpg|png)",
+  "index": "pipeline/meta.json"
+ },
+ "files": [
+  {
+   "path": "AGENTS.md",
+   "bytes": 7381,
+   "description": "Agent guide: start here"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2245,
+   "description": "Overview"
+  },
+  {
+   "path": "assets/charts.js",
+   "bytes": 20815,
+   "description": "Site script"
+  },
+  {
+   "path": "assets/core.js",
+   "bytes": 17837,
+   "description": "Site script"
+  },
+  {
+   "path": "assets/d3.min.js",
+   "bytes": 279706,
+   "description": "Site script"
+  },
+  {
+   "path": "docs/CODING_SCHEME.md",
+   "bytes": 1508,
+   "description": "Documentation"
+  },
+  {
+   "path": "docs/DATA_DICTIONARY.md",
+   "bytes": 5303,
+   "description": "Documentation"
+  },
+  {
+   "path": "docs/FINDINGS.md",
+   "bytes": 3037,
+   "description": "Documentation"
+  },
+  {
+   "path": "docs/METHOD.md",
+   "bytes": 1972,
+   "description": "Documentation"
+  },
+  {
+   "path": "docs/NEXT_HISTORICAL.md",
+   "bytes": 851,
+   "description": "Documentation"
+  },
+  {
+   "path": "docs/TERMINOLOGY.md",
+   "bytes": 1170,
+   "description": "Documentation"
+  },
+  {
+   "path": "gallery.html",
+   "bytes": 818318,
+   "description": "All thumbnails by language"
+  },
+  {
+   "path": "index.html",
+   "bytes": 40158,
+   "description": "Report page"
+  },
+  {
+   "path": "llms.txt",
+   "bytes": 1488,
+   "description": "LLM summary"
+  },
+  {
+   "path": "pipeline/auto.json",
+   "bytes": 593565,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/auto2.json",
+   "bytes": 218317,
+   "description": "Outline-fit centre estimates"
+  },
+  {
+   "path": "pipeline/build.py",
+   "bytes": 1336,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/codes.txt",
+   "bytes": 8184,
+   "description": "Hand codes, one line per language"
+  },
+  {
+   "path": "pipeline/composite.py",
+   "bytes": 2463,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/data/countries-110m.json",
+   "bytes": 107761,
+   "description": "External reference data"
+  },
+  {
+   "path": "pipeline/data/country-codes.csv",
+   "bytes": 134009,
+   "description": "External reference data"
+  },
+  {
+   "path": "pipeline/data/gdp.csv",
+   "bytes": 581509,
+   "description": "External reference data"
+  },
+  {
+   "path": "pipeline/data/population.csv",
+   "bytes": 561541,
+   "description": "External reference data"
+  },
+  {
+   "path": "pipeline/data/queries.csv",
+   "bytes": 10403,
+   "description": "Query list"
+  },
+  {
+   "path": "pipeline/dataset.py",
+   "bytes": 5771,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/dups.py",
+   "bytes": 1478,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/est.py",
+   "bytes": 4092,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/est2.py",
+   "bytes": 2863,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/extra.json",
+   "bytes": 3300,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/extra.py",
+   "bytes": 2313,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/images.json",
+   "bytes": 1791850,
+   "description": "Main image table (JSON)"
+  },
+  {
+   "path": "pipeline/land.py",
+   "bytes": 1655,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/langinfo.py",
+   "bytes": 6230,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/langs.csv",
+   "bytes": 40552,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/langs.json",
+   "bytes": 105789,
+   "description": "Main language table (JSON)"
+  },
+  {
+   "path": "pipeline/meta.json",
+   "bytes": 1115782,
+   "description": "Search metadata per image (query, source page, file)"
+  },
+  {
+   "path": "pipeline/neighbors.json",
+   "bytes": 21526,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/neighbors.py",
+   "bytes": 3297,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/out/images.csv",
+   "bytes": 673954,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/out/langs.csv",
+   "bytes": 28976,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/out/models.json",
+   "bytes": 3097,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/overlay.py",
+   "bytes": 1246,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/report_data.py",
+   "bytes": 6813,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/rows.json",
+   "bytes": 1534042,
+   "description": "Metadata + parsed codes + first-estimator output"
+  },
+  {
+   "path": "pipeline/runall.py",
+   "bytes": 415,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/runall2.py",
+   "bytes": 445,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/stacks.py",
+   "bytes": 8803,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/stats.py",
+   "bytes": 6139,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/stats_raw.json",
+   "bytes": 9306,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/triptych.py",
+   "bytes": 2009,
+   "description": "Pipeline script or intermediate"
+  },
+  {
+   "path": "pipeline/verdict.txt",
+   "bytes": 94,
+   "description": "Visual check of auto fits (ok/bad)"
+  },
+  {
+   "path": "report/blobs.json",
+   "bytes": 2261,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/charts.js",
+   "bytes": 20815,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/core.js",
+   "bytes": 17837,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/d3.js",
+   "bytes": 279706,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/images.csv",
+   "bytes": 673954,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/index.html",
+   "bytes": 36076,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/langs.csv",
+   "bytes": 28976,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/mock.html",
+   "bytes": 1839,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/models.json",
+   "bytes": 3097,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/shot.py",
+   "bytes": 1270,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "report/stats.json",
+   "bytes": 14920,
+   "description": "Claude-artifact copy of the report"
+  },
+  {
+   "path": "results/figures/coding_sheets/s00.jpg",
+   "bytes": 232120,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s01.jpg",
+   "bytes": 232865,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s02.jpg",
+   "bytes": 225218,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s03.jpg",
+   "bytes": 221128,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s04.jpg",
+   "bytes": 235139,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s05.jpg",
+   "bytes": 211252,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s06.jpg",
+   "bytes": 220311,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s07.jpg",
+   "bytes": 213568,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s08.jpg",
+   "bytes": 217507,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s09.jpg",
+   "bytes": 230124,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s10.jpg",
+   "bytes": 238986,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s11.jpg",
+   "bytes": 230573,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s12.jpg",
+   "bytes": 217960,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s13.jpg",
+   "bytes": 217461,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s14.jpg",
+   "bytes": 227923,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s15.jpg",
+   "bytes": 228098,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s16.jpg",
+   "bytes": 236810,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s17.jpg",
+   "bytes": 216489,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s18.jpg",
+   "bytes": 243047,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s19.jpg",
+   "bytes": 240761,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s20.jpg",
+   "bytes": 237271,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s21.jpg",
+   "bytes": 227873,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s22.jpg",
+   "bytes": 225482,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s23.jpg",
+   "bytes": 222832,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s24.jpg",
+   "bytes": 225614,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s25.jpg",
+   "bytes": 213804,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s26.jpg",
+   "bytes": 226650,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s27.jpg",
+   "bytes": 204660,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s28.jpg",
+   "bytes": 230316,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s29.jpg",
+   "bytes": 240428,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s30.jpg",
+   "bytes": 243134,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s31.jpg",
+   "bytes": 237894,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s32.jpg",
+   "bytes": 213124,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s33.jpg",
+   "bytes": 204922,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s34.jpg",
+   "bytes": 228344,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s35.jpg",
+   "bytes": 217126,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s36.jpg",
+   "bytes": 230338,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s37.jpg",
+   "bytes": 210502,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s38.jpg",
+   "bytes": 203172,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s39.jpg",
+   "bytes": 188932,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s40.jpg",
+   "bytes": 208463,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s41.jpg",
+   "bytes": 223444,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s42.jpg",
+   "bytes": 204699,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s43.jpg",
+   "bytes": 172173,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s44.jpg",
+   "bytes": 245843,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s45.jpg",
+   "bytes": 209264,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s46.jpg",
+   "bytes": 221960,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s47.jpg",
+   "bytes": 187683,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s48.jpg",
+   "bytes": 213337,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s49.jpg",
+   "bytes": 223079,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s50.jpg",
+   "bytes": 217304,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s51.jpg",
+   "bytes": 193958,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s52.jpg",
+   "bytes": 193206,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s53.jpg",
+   "bytes": 196822,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/coding_sheets/s54.jpg",
+   "bytes": 62241,
+   "description": "Contact sheet used for hand-coding"
+  },
+  {
+   "path": "results/figures/examples/overlay_east_asia.png",
+   "bytes": 337701,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/overlay_english.png",
+   "bytes": 366169,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/overlay_russia_west.jpg",
+   "bytes": 47231,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/overlay_russia_west.png",
+   "bytes": 295534,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/trip_east_asia.jpg",
+   "bytes": 414345,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/trip_english.jpg",
+   "bytes": 250224,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/trip_other_centred.jpg",
+   "bytes": 264641,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/examples/trip_russia_germany.jpg",
+   "bytes": 224868,
+   "description": "Example triptych or overlay"
+  },
+  {
+   "path": "results/figures/other_layout_maps_by_language.png",
+   "bytes": 9545255,
+   "description": "Original captioned table of other-layout maps by language and query"
+  },
+  {
+   "path": "results/figures/stacks/all.jpg",
+   "bytes": 19821,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/band_eurasia-shifted.jpg",
+   "bytes": 24757,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/band_greenwich.jpg",
+   "bytes": 20464,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/band_pacific.jpg",
+   "bytes": 29601,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_africa_eu.jpg",
+   "bytes": 26408,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_arab_persian_turkish.jpg",
+   "bytes": 34160,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_ea_eu.jpg",
+   "bytes": 27809,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_india_sea.jpg",
+   "bytes": 27635,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_kcj.jpg",
+   "bytes": 37169,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_kcj_pacific.jpg",
+   "bytes": 38673,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_postsoviet_west.jpg",
+   "bytes": 27081,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_ru_west.jpg",
+   "bytes": 30513,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_spanish.jpg",
+   "bytes": 34363,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/cmp_us_uk_au.jpg",
+   "bytes": 34946,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/index.json",
+   "bytes": 2057,
+   "description": "Titles and map counts for each stack image"
+  },
+  {
+   "path": "results/figures/stacks/kids.jpg",
+   "bytes": 21001,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/nonoecd.jpg",
+   "bytes": 21937,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/oecd.jpg",
+   "bytes": 21535,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_caucasus.jpg",
+   "bytes": 27842,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_central_asia.jpg",
+   "bytes": 27338,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_east_africa.jpg",
+   "bytes": 28475,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_east_asia.jpg",
+   "bytes": 29372,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_europe.jpg",
+   "bytes": 19295,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_latin_america.jpg",
+   "bytes": 25750,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_north_africa.jpg",
+   "bytes": 29088,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_north_america.jpg",
+   "bytes": 30030,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_oceania.jpg",
+   "bytes": 30887,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_russia_regional.jpg",
+   "bytes": 31877,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_south_asia.jpg",
+   "bytes": 24053,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_southeast_asia.jpg",
+   "bytes": 24686,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_southern_africa.jpg",
+   "bytes": 28649,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_west_africa.jpg",
+   "bytes": 29839,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/reg_west_asia.jpg",
+   "bytes": 26313,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/sheet_eurasia.jpg",
+   "bytes": 560681,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/sheet_nonstandard.jpg",
+   "bytes": 479285,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/sheet_size.jpg",
+   "bytes": 401194,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/size.jpg",
+   "bytes": 33309,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/figures/stacks/southup.jpg",
+   "bytes": 25592,
+   "description": "Stacked-map image"
+  },
+  {
+   "path": "results/images.csv",
+   "bytes": 673954,
+   "description": "One row per image (2,934)"
+  },
+  {
+   "path": "results/langs.csv",
+   "bytes": 28976,
+   "description": "One row per language search (163)"
+  },
+  {
+   "path": "results/models.json",
+   "bytes": 3097,
+   "description": "Logistic regression odds ratios"
+  },
+  {
+   "path": "results/stats.json",
+   "bytes": 14920,
+   "description": "Weighted shares, correlations, neighbour tests, reuse"
+  }
+ ]
+}

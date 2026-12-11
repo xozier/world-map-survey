@@ -1,0 +1,345 @@
+{
+ "rows": [
+  {
+   "group": "Weighted shares",
+   "metric": "Population-weighted share of other-layout maps (national languages, weighted by country population)",
+   "value": 11.4,
+   "n": 80,
+   "note": "%"
+  },
+  {
+   "group": "Weighted shares",
+   "metric": "Speaker-weighted share of other-layout maps",
+   "value": 5.6,
+   "n": 106,
+   "note": "%"
+  },
+  {
+   "group": "Weighted shares",
+   "metric": "Unweighted average over languages",
+   "value": 3.5,
+   "n": 106,
+   "note": "%"
+  },
+  {
+   "group": "Weighted shares",
+   "metric": "Population-weighted share of Pacific-centred maps",
+   "value": 11.3,
+   "n": 80,
+   "note": "%"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Speakers vs Share in other layouts",
+   "value": 0.248,
+   "n": 106,
+   "note": "p=0.0103"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Speakers vs Share Russian-centred",
+   "value": -0.192,
+   "n": 106,
+   "note": "p=0.0491"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Speakers vs Share kids' maps",
+   "value": 0.111,
+   "n": 106,
+   "note": "p=0.2577"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Speakers vs number of whole-world maps found",
+   "value": 0.467,
+   "n": 163,
+   "note": "p=0.0000"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Speakers vs share of maps unique to that language",
+   "value": -0.161,
+   "n": 106,
+   "note": "p=0.0983"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP vs Share in other layouts",
+   "value": 0.288,
+   "n": 106,
+   "note": "p=0.0028"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP vs Share Russian-centred",
+   "value": -0.286,
+   "n": 106,
+   "note": "p=0.0029"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP vs Share kids' maps",
+   "value": 0.381,
+   "n": 106,
+   "note": "p=0.0001"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP vs number of whole-world maps found",
+   "value": 0.256,
+   "n": 163,
+   "note": "p=0.0010"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP vs share of maps unique to that language",
+   "value": -0.015,
+   "n": 106,
+   "note": "p=0.8752"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP per person vs Share in other layouts",
+   "value": 0.011,
+   "n": 106,
+   "note": "p=0.9099"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP per person vs Share Russian-centred",
+   "value": -0.129,
+   "n": 106,
+   "note": "p=0.1887"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP per person vs Share kids' maps",
+   "value": 0.342,
+   "n": 106,
+   "note": "p=0.0003"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP per person vs number of whole-world maps found",
+   "value": 0.247,
+   "n": 163,
+   "note": "p=0.0015"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "GDP per person vs share of maps unique to that language",
+   "value": 0.147,
+   "n": 106,
+   "note": "p=0.1314"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Longitude of search country vs Share in other layouts",
+   "value": 0.275,
+   "n": 106,
+   "note": "p=0.0044"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Longitude of search country vs Share Russian-centred",
+   "value": 0.201,
+   "n": 106,
+   "note": "p=0.0390"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Longitude of search country vs Share kids' maps",
+   "value": -0.227,
+   "n": 106,
+   "note": "p=0.0192"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Longitude of search country vs number of whole-world maps found",
+   "value": 0.073,
+   "n": 163,
+   "note": "p=0.3564"
+  },
+  {
+   "group": "Rank correlations",
+   "metric": "Longitude of search country vs share of maps unique to that language",
+   "value": -0.051,
+   "n": 106,
+   "note": "p=0.6032"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Korean vs Chinese (Simplified) (Pacific)",
+   "value": 0.9244,
+   "n": "7 vs 4",
+   "note": "median 150° vs 151°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Korean vs Japanese (Pacific)",
+   "value": 0.569,
+   "n": "7 vs 4",
+   "note": "median 150° vs 152°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Japanese vs Chinese (Simplified) (Pacific)",
+   "value": 0.766,
+   "n": "4 vs 4",
+   "note": "median 152° vs 151°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Korean vs Chinese (Traditional) (Pacific)",
+   "value": 0.6465,
+   "n": "7 vs 3",
+   "note": "median 150° vs 151°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "English (US) vs Welsh",
+   "value": 0.7837,
+   "n": "12 vs 2",
+   "note": "median 12° vs 10°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "English (US) vs English (Australia)",
+   "value": 0.8868,
+   "n": "12 vs 9",
+   "note": "median 12° vs 8°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Russian vs German",
+   "value": 0.0042,
+   "n": "11 vs 15",
+   "note": "median 39° vs 8°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Russian vs French",
+   "value": 0.0614,
+   "n": "11 vs 10",
+   "note": "median 39° vs 12°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Kazakh vs German",
+   "value": 0.0067,
+   "n": "12 vs 15",
+   "note": "median 28° vs 8°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Spanish vs Spanish (Mexico)",
+   "value": 0.8279,
+   "n": "10 vs 6",
+   "note": "median 12° vs 10°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Spanish vs Spanish (Argentina)",
+   "value": 0.5131,
+   "n": "10 vs 9",
+   "note": "median 12° vs 8°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Portuguese (Portugal) vs Portuguese (Brazil)",
+   "value": 1.0,
+   "n": "11 vs 9",
+   "note": "median 9° vs 9°"
+  },
+  {
+   "group": "Neighbour comparisons (Mann–Whitney on map centres)",
+   "metric": "Arabic vs Persian",
+   "value": 0.6711,
+   "n": "7 vs 9",
+   "note": "median 8° vs 18°"
+  },
+  {
+   "group": "Self-centring",
+   "metric": "Median distance between map centre and searcher country (all measured maps)",
+   "value": 29.9,
+   "n": 838,
+   "note": "degrees"
+  },
+  {
+   "group": "Self-centring",
+   "metric": "Median distance, Pacific maps",
+   "value": 32.8,
+   "n": 31,
+   "note": "degrees"
+  },
+  {
+   "group": "Self-centring",
+   "metric": "Median distance, Greenwich maps",
+   "value": 30.2,
+   "n": 759,
+   "note": "degrees"
+  },
+  {
+   "group": "Self-centring",
+   "metric": "Median distance, Russian-centred maps",
+   "value": 19.0,
+   "n": 47,
+   "note": "degrees"
+  },
+  {
+   "group": "Self-centring",
+   "metric": "Measured maps centred within 30° of the searcher country",
+   "value": 422,
+   "n": 838,
+   "note": "maps"
+  },
+  {
+   "group": "Reuse",
+   "metric": "Whole-world maps that also appeared in another language's results",
+   "value": 32.9,
+   "n": 1439,
+   "note": "%"
+  },
+  {
+   "group": "Reuse",
+   "metric": "Distinct whole-world images",
+   "value": 1113,
+   "n": 1439,
+   "note": "images"
+  },
+  {
+   "group": "Reuse",
+   "metric": "Median share of a language's maps found in no other language",
+   "value": 75.0,
+   "n": 106,
+   "note": "%"
+  },
+  {
+   "group": "Position",
+   "metric": "Median position of the first other-layout map",
+   "value": 11.5,
+   "n": 22,
+   "note": "rank"
+  },
+  {
+   "group": "Position",
+   "metric": "Languages whose first result was in another layout",
+   "value": 5,
+   "n": 22,
+   "note": "languages"
+  }
+ ],
+ "meta": [
+  {
+   "label": "report_data.py",
+   "value": "import json,re,math,numpy as np,pandas as pd\nfrom urllib.parse import urlparse\nfrom scipy.stats import spearmanr,mannwhitneyu\nimg=pd.DataFrame(json.load(open('images.json')));a2={a['id']:a for a in json.load(open('auto2.json'))}\nlang=pd.read_csv('langs.csv',keep_default_na=False,na_values=[''])\nlang.loc[lang.continent.isna(),'continent']='NAM'\nCL={'W':'World map','P':'Partial or zoomed','H':'Historical','X':'Not a map'}\ndef dom(u):\n    try:\n        h=urlparse(u).hostname or ''\n        h=re.sub(r'^(www|m|en|ko|ja|zh|fr|de|es|ru|ar|fa|hi|id|pt|it|tr|uk|pl|nl|sv|vi|th)\\.','',h)\n        return h\n    except Exception: return ''\ndef dclass(h):\n    if 'wikipedia' in h or 'wikimedia' in h or 'wikiwand' in h: return 'Wikipedia'\n    if any(k in h for k in ['amazon','ebay','aliexpress','etsy','shopee','tokopedia','coupang','rakuten','temu','ozon','wildberries','alibaba','lazada','mercadolibre','walmart','trendyol','gmarket','11st','taobao','jd.com','kaspi','kasprom']): return 'Shop'\n    if any(k in h for k in ['shutterstock','istock','gettyimages','alamy','dreamstime','123rf','freepik','vecteezy','depositphotos','adobe','pngtree','pixabay','canva','pinterest','pinimg']): return 'Stock/Pinterest'\n    if any(k in h for k in ['youtube','facebook','instagram','tiktok','x.com','twitter','reddit','vk.com','naver','daum','zhihu','weibo','quora','medium']): return 'Social/forum'\n    if any(k in h for k in ['bbc','cnn','news','nytimes','guardian','npr','times','post','tribune','herald','gazette','aljazeera','tv','radio']): return 'News'\n    if any(k in h for k in ['.edu','.ac.','school','edu.','learn','teach','study','kids','class','twinkl','britannica','nationalgeographic']): return 'Education'\n    return 'Other'\nm=img.merge(lang[['i','continent','oecd','status','speakers_m','gdp_pc','gdp_usd','home_lon','script']],on='i',how='left')\nm['domain']=m.lpage.fillna('').map(dom);m['domain_class']=m.domain.map(dclass)\nm['fit_proj']=[ (a2.get(k,{}).get('proj') if (c is not None and not (isinstance(c,float) and math.isnan(c))) else None) for k,c in zip(m.id,m.centre)]\nPJ={'eq':'Rectangular (equirect./Miller)','merc':'Mercator-like','rob':'Oval (Robinson-like)'}\nm['fit_proj']=m.fit_proj.map(lambda p:PJ.get(p) if p else None)\nm['d_home']=[ (abs((c-h+180)%360-180) if (c==c and c is not None and h==h) else None) for c,h in zip(m.centre,m.home_lon)]\nim=pd.DataFrame(dict(id=m.id,lang_id=m.i,language=m.lang,region=m.reg,rank=m.j+1,kind=m.cls.map(CL),\n  centre_band=m.band.where(m.cls=='W'),centre_lon=m.centre,south_up=m.south_up.astype(int),special=m.special,kids=m.kids.astype(int),\n  nonstandard=m.nonstd_strict.astype(int),nonstandard_broad=m.nonstd_broad.astype(int),eurasia_shift=m.eurasia_shift.astype(int),\n  langs_sharing_image=m.dup_langs,image_group=m.dup_cluster,continent=m.continent,oecd=m.oecd.astype(int),status=m.status,script=m.script,\n  home_lon=m.home_lon.round(1),centre_minus_home=m.d_home,fit_projection=m.fit_proj,source_type=m.domain_class,source_domain=m.domain,source_page=m.lpage))\nim.to_csv('out/images.csv',index=False)\n# langs output: ensure continent NAM, add script local_share already\nlg=pd.read_csv('out/langs.csv',keep_default_na=False,na_values=[''])\nlg['script']=lg.language.map(dict(zip(lang.lang,lang.script)))\nlg.to_csv('out/langs.csv',index=False)\n# ---- analysis outputs (json with code) ----\nW=im[im.kind=='World map'];L=lg;L5=L[L.n_world>=5]\nrows=[]\ndef add(group,metric,value,n=None,note=None): rows.append(dict(group=group,metric=metric,value=value,n=n,note=note))\n# weighted\nnat=L5[L5.status=='national']\nadd('Weighted shares','Population-weighted share of non-standard maps (national languages, weighted by country population)',round(100*float(np.average(nat.n_nonstd_strict/nat.n_world,weights=nat['pop'])),1),len(nat),'%')\nadd('Weighted shares','Speaker-weighted share of non-standard maps',round(100*float(np.average(L5.n_nonstd_strict/L5.n_world,weights=L5.speakers_m)),1),len(L5),'%')\nadd('Weighted shares','Unweighted average over languages',round(100*float((L5.n_nonstd_strict/L5.n_world).mean()),1),len(L5),'%')\nadd('Weighted shares','Population-weighted share of Pacific-centred maps',round(100*float(np.average(nat.n_pacific/nat.n_world,weights=nat['pop'])),1),len(nat),'%')\n# spearman\nfor f,lab in [('speakers_m','Speakers'),('gdp_usd','GDP'),('gdp_pc','GDP per person'),('home_lon','Longitude of search country')]:\n    for y,ylab in [('n_nonstd_strict','Share non-standard'),('n_eurasia','Share centred east of Europe'),('n_kids','Share kids\\' maps')]:\n        r,p=spearmanr(L5[f],L5[y]/L5.n_world);add('Rank correlations',f'{lab} vs {ylab}',round(float(r),3),len(L5),f'p={p:.4f}')\n    r,p=spearmanr(L[f],L.n_world);add('Rank correlations',f'{lab} vs number of whole-world maps found',round(float(r),3),len(L),f'p={p:.4f}')\n    r,p=spearmanr(L5[f],L5.local_share);add('Rank correlations',f'{lab} vs share of maps unique to that language',round(float(r),3),len(L5),f'p={p:.4f}')\n# neighbour tests\nnb=json.load(open('neighbors.json'))['tests']\nfor k,v in nb.items():\n    if 'p' in v: add('Neighbour comparisons (Mann–Whitney on map centres)',k,v['p'],f\"{v['na']} vs {v['nb']}\",f\"median {v['med_a']:.0f}° vs {v['med_b']:.0f}°\")\n# self-centring\nC=W[W.centre_minus_home.notna()]\nadd('Self-centring','Median distance between map centre and searcher country (all measured maps)',round(float(C.centre_minus_home.median()),1),len(C),'degrees')\nfor b in ['Pacific','Greenwich','Eurasia-shifted']:\n    x=C[C.centre_band==b]\n    if len(x): add('Self-centring',f'Median distance, {b} maps',round(float(x.centre_minus_home.median()),1),len(x),'degrees')\nadd('Self-centring','Measured maps centred within 30° of the searcher country',int((C.centre_minus_home<=30).sum()),len(C),'maps')\n# duplicates\nadd('Reuse','Whole-world maps that also appeared in another language\\'s results',round(100*float((W.langs_sharing_image>=2).mean()),1),len(W),'%')\nadd('Reuse','Distinct whole-world images',int(W.image_group.nunique()),len(W),'images')\nadd('Reuse','Median share of a language\\'s maps found in no other language',round(100*float(L5.local_share.median()),1),len(L5),'%')\n# rank\nfr=L.first_nonstd_rank.dropna()\nadd('Position','Median position of the first non-standard map',float(fr.median()),len(fr),'rank')\nadd('Position','Languages whose first result was non-standard',int((fr==1).sum()),len(fr),'languages')\njson.dump(dict(rows=rows,meta=[dict(label='report_data.py',value=open(__file__).read(),type='code',lang='python'),dict(label='Input',value='images.json, langs.csv (languages with ≥5 whole-world maps unless noted)')]),open('out/stats.json','w'),indent=1,ensure_ascii=False)\npd.DataFrame(rows).to_csv('/tmp/stats_preview.csv',index=False)\nprint(pd.DataFrame(rows).to_string())\nprint(W.source_type.value_counts(), W.fit_projection.value_counts())\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "images.json, langs.csv (languages with ≥5 whole-world maps unless noted)"
+  }
+ ]
+}

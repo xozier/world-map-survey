@@ -1,0 +1,164 @@
+lang_id,language,region,query,google_country,country,continent,subregion,oecd,status,script,speakers_m,pop,gdp_usd,gdp_pc,home_lon,n_results,n_world,n_partial,n_hist,n_nonmap,n_nonstd_strict,n_nonstd_broad,n_pacific,n_eurasia,n_southup,n_kids,n_kids_nonstd,first_nonstd_rank,median_centre,local_share
+0,Korean,East Asia,세계지도,KR,South Korea,AS,Eastern Asia,1,national,Hangul,81.0,51684564.0,1872374961553.0,36226.966,127.512,18,14,4,0,0,11,11,10,0,0,3,1,1.0,148.0,0.929
+1,Japanese,East Asia,世界地図,JP,Japan,AS,Eastern Asia,1,national,CJK,125.0,123366734.0,4435162999977.0,35951.045,137.156,18,17,1,0,0,14,14,14,0,0,4,4,1.0,149.0,0.941
+2,Chinese (Simplified),East Asia,世界地图,CN,China,AS,Eastern Asia,0,national,CJK,1140.0,1406585000.0,19498039388043.0,13861.97,105.16,18,16,0,2,0,6,6,6,0,0,2,1,1.0,14.0,0.688
+3,Chinese (Traditional),East Asia,世界地圖,TW,Taiwan,AS,Eastern Asia,0,national,CJK,30.0,23400000.0,781000000000.0,33376.068,121.105,18,17,0,0,1,6,6,6,0,0,2,1,3.0,20.0,0.706
+4,Mongolian,East Asia,дэлхийн газрын зураг,MN,Mongolia,AS,Eastern Asia,0,national,Cyrillic,5.7,3568978.0,25369107325.0,7108.227,104.753,18,13,5,0,0,0,1,0,3,0,0,0,,15.0,0.846
+5,Tibetan,East Asia,འཛམ་གླིང་ས་ཁྲ།,CN,China,AS,Eastern Asia,0,minority,Tibetan,6.0,1406585000.0,19498039388043.0,13861.97,105.16,18,1,6,0,11,0,0,0,0,0,0,0,,,0.0
+6,Vietnamese,Southeast Asia,bản đồ thế giới,VN,Vietnam,AS,South-eastern Asia,0,national,Latin,86.0,101598527.0,514697215165.0,5065.991,105.934,18,9,9,0,0,0,0,0,0,0,0,0,,10.0,0.667
+7,Thai,Southeast Asia,แผนที่โลก,TH,Thailand,AS,South-eastern Asia,0,national,Thai,61.0,71619863.0,577009981112.0,8056.564,100.664,18,12,6,0,0,0,1,0,0,0,0,0,,11.5,0.833
+8,Khmer,Southeast Asia,ផែនទីពិភពលោក,KH,Cambodia,AS,South-eastern Asia,0,national,Khmer,18.0,17847982.0,51267065843.0,2872.429,105.008,18,12,6,0,0,0,1,0,0,0,0,0,,9.0,0.667
+9,Lao,Southeast Asia,ແຜນທີ່ໂລກ,LA,Laos,AS,South-eastern Asia,0,national,Lao,30.0,7873046.0,18302970219.0,2324.764,103.544,18,8,8,0,2,0,0,0,0,0,1,0,,7.0,0.625
+10,Burmese,Southeast Asia,ကမ္ဘာ့မြေပုံ,MM,Myanmar,AS,South-eastern Asia,0,national,Burmese,43.0,54850648.0,81665773810.0,1488.875,97.105,18,9,9,0,0,0,0,0,0,0,1,0,,13.0,0.667
+11,Indonesian,Southeast Asia,peta dunia,ID,Indonesia,AS,South-eastern Asia,0,national,Latin,250.0,285721236.0,1445642584164.0,5059.626,119.74,18,14,4,0,0,2,2,2,0,0,1,0,13.0,10.0,0.143
+12,Tagalog,Southeast Asia,mapa ng mundo,PH,Philippines,AS,South-eastern Asia,0,national,Latin,83.0,116786962.0,487086123720.0,4170.723,122.802,18,11,3,1,3,0,0,0,0,0,0,0,,10.0,0.545
+13,Malay,Southeast Asia,peta dunia,MY,Malaysia,AS,South-eastern Asia,0,national,Latin,80.0,35977838.0,472193128645.0,13124.555,109.696,18,15,3,0,0,0,0,0,0,0,0,0,,10.0,0.333
+14,Javanese,Southeast Asia,peta donya,ID,Indonesia,AS,South-eastern Asia,0,minority,Latin,68.0,285721236.0,1445642584164.0,5059.626,119.74,18,16,2,0,0,1,1,1,0,0,1,0,13.0,10.5,0.25
+15,Sundanese,Southeast Asia,peta dunya,ID,Indonesia,AS,South-eastern Asia,0,minority,Latin,32.0,285721236.0,1445642584164.0,5059.626,119.74,18,15,3,0,0,2,5,2,0,0,2,0,11.0,10.5,0.333
+16,Cebuano,Southeast Asia,mapa sa kalibutan,PH,Philippines,AS,South-eastern Asia,0,minority,Latin,28.0,116786962.0,487086123720.0,4170.723,122.802,18,7,9,2,0,1,1,1,2,0,0,0,17.0,40.0,0.857
+17,Hmong,Southeast Asia,daim ntawv qhia ntiaj teb,LA,Laos,AS,South-eastern Asia,0,minority,Latin,4.0,7873046.0,18302970219.0,2324.764,103.544,18,1,4,0,13,0,0,0,0,0,0,0,,,1.0
+18,Tetum,Southeast Asia,mapa mundu,TL,Timor-Leste,OC,South-eastern Asia,0,national,Latin,1.2,1418517.0,1902180258.0,1340.964,125.837,18,17,1,0,0,0,1,0,0,0,0,0,,11.5,0.294
+19,Hindi,South Asia,विश्व का मानचित्र,IN,India,AS,Southern Asia,0,national,Devanagari,610.0,1463865525.0,3956067115772.0,2702.48,83.653,18,14,3,0,1,0,0,0,0,0,4,0,,9.0,0.714
+20,Bengali,South Asia,বিশ্ব মানচিত্র,BD,Bangladesh,AS,Southern Asia,0,national,Bengali,285.0,175686899.0,456319229256.0,2597.344,90.616,18,12,5,0,1,0,0,0,0,0,1,0,,6.0,0.667
+21,Tamil,South Asia,உலக வரைபடம்,IN,India,AS,Southern Asia,0,minority,Tamil,87.0,1463865525.0,3956067115772.0,2702.48,83.653,18,13,5,0,0,0,0,0,0,0,1,0,,4.0,0.462
+22,Sinhala,South Asia,ලෝක සිතියම,LK,Sri Lanka,AS,Southern Asia,0,national,Sinhala,17.0,21756000.0,108825231671.0,5002.079,80.864,18,4,13,0,1,0,0,0,0,0,0,0,,11.5,1.0
+23,Nepali,South Asia,विश्वको नक्सा,NP,Nepal,AS,Southern Asia,0,national,Devanagari,32.0,29618118.0,45489810283.0,1535.878,84.415,18,13,3,1,1,0,2,0,0,0,2,0,,0.0,0.692
+24,Urdu,South Asia,دنیا کا نقشہ,PK,Pakistan,AS,Southern Asia,0,national,Arabic,232.0,255219554.0,407307214476.0,1595.909,69.272,18,8,8,1,1,0,0,0,0,0,0,0,,6.0,0.625
+25,Punjabi,South Asia,ਵਿਸ਼ਵ ਦਾ ਨਕਸ਼ਾ,IN,India,AS,Southern Asia,0,minority,Gurmukhi,150.0,1463865525.0,3956067115772.0,2702.48,83.653,18,6,7,0,5,1,2,0,0,0,1,0,13.0,10.5,0.833
+26,Gujarati,South Asia,વિશ્વનો નકશો,IN,India,AS,Southern Asia,0,minority,Gujarati,62.0,1463865525.0,3956067115772.0,2702.48,83.653,18,10,7,0,1,1,1,1,0,0,3,0,14.0,3.0,0.9
+27,Marathi,South Asia,जगाचा नकाशा,IN,India,AS,Southern Asia,0,minority,Devanagari,99.0,1463865525.0,3956067115772.0,2702.48,83.653,18,15,3,0,0,0,1,0,0,0,2,0,,4.0,0.8
+28,Telugu,South Asia,ప్రపంచ పటం,IN,India,AS,Southern Asia,0,minority,Telugu,96.0,1463865525.0,3956067115772.0,2702.48,83.653,18,15,0,0,3,0,1,0,0,0,2,0,,1.0,0.4
+29,Kannada,South Asia,ವಿಶ್ವ ಭೂಪಟ,IN,India,AS,Southern Asia,0,minority,Kannada,59.0,1463865525.0,3956067115772.0,2702.48,83.653,18,16,2,0,0,0,0,0,0,0,2,0,,4.0,0.625
+30,Malayalam,South Asia,ലോക ഭൂപടം,IN,India,AS,Southern Asia,0,minority,Malayalam,37.0,1463865525.0,3956067115772.0,2702.48,83.653,18,15,2,0,1,1,1,1,0,1,1,0,2.0,9.0,0.6
+31,Odia,South Asia,ବିଶ୍ୱ ମାନଚିତ୍ର,IN,India,AS,Southern Asia,0,minority,Odia,40.0,1463865525.0,3956067115772.0,2702.48,83.653,18,4,0,1,13,0,3,0,0,0,0,0,,,1.0
+32,Assamese,South Asia,বিশ্বৰ মানচিত্ৰ,IN,India,AS,Southern Asia,0,minority,Bengali,24.0,1463865525.0,3956067115772.0,2702.48,83.653,18,13,0,5,0,0,0,0,0,0,0,0,,4.0,0.154
+33,Dzongkha,South Asia,འཛམ་གླིང་ས་ཁྲ།,BT,Bhutan,AS,Southern Asia,0,national,Tibetan,0.7,796682.0,3579320145.0,4492.784,90.487,18,1,7,0,10,0,0,0,0,0,0,0,,,0.0
+34,Dhivehi,South Asia,ދުނިޔޭގެ ޗާޓު,MV,Maldives,AS,Southern Asia,0,national,Thaana,0.4,529676.0,7741066861.0,14614.721,73.2,18,6,4,0,8,0,3,0,0,0,0,0,,8.0,1.0
+35,Kazakh,Central Asia,әлем картасы,KZ,Kazakhstan,AS,Central Asia,0,national,Cyrillic,16.0,20843754.0,306239209650.0,14692.133,65.081,18,16,0,0,2,1,1,1,5,1,2,0,15.0,27.5,0.688
+36,Uzbek,Central Asia,dunyo xaritasi,UZ,Uzbekistan,AS,Central Asia,0,national,Latin,44.0,37053428.0,147038081129.0,3968.272,65.553,18,12,3,0,3,0,0,0,6,0,0,0,,36.0,0.833
+37,Kyrgyz,Central Asia,дүйнөнүн картасы,KG,Kyrgyzstan,AS,Central Asia,0,national,Cyrillic,5.0,7343064.0,22623752095.0,3080.969,74.055,18,11,5,1,1,0,0,0,7,0,0,0,,21.5,0.818
+38,Tajik,Central Asia,харитаи ҷаҳон,TJ,Tajikistan,AS,Central Asia,0,national,Cyrillic,10.0,10786734.0,17660626562.0,1637.254,70.953,18,7,4,0,7,0,0,0,4,0,0,0,,23.0,0.857
+39,Uyghur,Central Asia,دۇنيا خەرىتىسى,CN,China,AS,Eastern Asia,0,minority,Arabic,11.0,1406585000.0,19498039388043.0,13861.97,105.16,18,3,1,5,9,1,1,1,0,0,0,0,1.0,156.0,1.0
+40,Turkmen,Central Asia,dünýä kartasy,TM,Turkmenistan,AS,Central Asia,0,national,Latin,7.0,7618847.0,49828621356.0,6540.179,58.521,18,12,3,0,3,0,0,0,2,0,1,0,,7.5,0.667
+41,Tatar,Russia (regional),дөнья картасы,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,5.0,143513328.0,2561310169359.0,17847.194,91.23,18,7,5,3,3,0,0,0,1,0,0,0,,6.0,0.571
+42,Bashkir,Russia (regional),донъя картаһы,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,1.2,143513328.0,2561310169359.0,17847.194,91.23,18,4,11,2,1,0,1,0,0,0,0,0,,22.5,0.5
+43,Chechen,Russia (regional),дуьненан карта,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,1.8,143513328.0,2561310169359.0,17847.194,91.23,18,1,9,0,8,0,0,0,0,0,0,0,,30.0,1.0
+44,Sakha (Yakut),Russia (regional),аан дойду картата,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,0.45,143513328.0,2561310169359.0,17847.194,91.23,18,2,9,0,7,0,0,0,2,0,0,0,,38.0,1.0
+45,Buryat,Russia (regional),дэлхэйн карта,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,0.3,143513328.0,2561310169359.0,17847.194,91.23,18,0,11,0,7,0,0,0,0,0,0,0,,,
+46,Chuvash,Russia (regional),тĕнче карти,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,1.0,143513328.0,2561310169359.0,17847.194,91.23,18,1,0,0,17,0,0,0,0,0,0,0,,10.0,0.0
+47,Georgian,Caucasus,მსოფლიო რუკა,GE,Georgia,AS,Western Asia,0,national,Georgian,3.9,3935766.0,38143612855.0,9691.535,43.473,18,15,3,0,0,0,0,0,2,0,3,0,,12.0,0.867
+48,Armenian,Caucasus,աշխարհի քարտեզ,AM,Armenia,AS,Western Asia,0,national,Armenian,6.7,3086700.0,29243452882.0,9474.018,45.238,18,18,0,0,0,0,1,0,2,0,2,0,,8.0,0.833
+49,Azerbaijani,Caucasus,dünya xəritəsi,AZ,Azerbaijan,AS,Western Asia,0,national,Latin,24.0,10246996.0,75937647059.0,7410.723,46.984,18,15,3,0,0,0,0,0,6,0,0,0,,25.0,0.8
+50,Ossetian,Caucasus,дунейы карт,RU,Russia,EU,Eastern Europe,0,minority,Cyrillic,0.5,143513328.0,2561310169359.0,17847.194,91.23,18,0,12,1,5,0,0,0,0,0,0,0,,,
+51,Persian,West Asia,نقشه جهان,IR,Iran,AS,Southern Asia,0,national,Arabic,130.0,92417681.0,362682115433.0,3924.38,53.206,18,10,8,0,0,0,1,0,0,0,2,0,,18.0,0.8
+52,Pashto,West Asia,د نړۍ نقشه,AF,Afghanistan,AS,Southern Asia,0,national,Arabic,60.0,43844111.0,17778508876.0,405.494,67.785,18,6,6,1,5,0,1,0,0,0,0,0,,0.0,0.5
+53,Arabic,West Asia,خريطة العالم,SA,Saudi Arabia,AS,Western Asia,0,national,Arabic,380.0,36973555.0,1276942933333.0,34536.656,44.129,18,14,3,0,1,1,1,1,0,0,3,0,16.0,8.0,0.0
+54,Hebrew,West Asia,מפת העולם,IL,Israel,AS,Western Asia,1,national,Hebrew,9.0,10122800.0,610777842874.0,60336.848,35.184,18,12,5,0,1,0,0,0,0,0,1,0,,8.0,0.75
+55,Turkish,West Asia,dünya haritası,TR,Türkiye,AS,Western Asia,1,national,Latin,90.0,85878556.0,1597293229287.0,18599.442,34.996,18,11,7,0,0,1,1,1,0,0,1,0,1.0,10.5,0.818
+56,Kurdish (Kurmanji),West Asia,nexşeya cîhanê,TR,Türkiye,AS,Western Asia,1,minority,Latin,16.0,85878556.0,1597293229287.0,18599.442,34.996,18,3,7,0,8,0,1,0,0,0,0,0,,12.0,1.0
+57,Syriac/Aramaic (Assyrian),West Asia,ܡܦܐ ܕܥܠܡܐ,IQ,Iraq,AS,Western Asia,0,minority,Syriac,0.9,47020774.0,254367293538.0,5409.679,44.472,18,0,0,0,18,0,0,0,0,0,0,0,,,
+58,Russian,Europe,карта мира,RU,Russia,EU,Eastern Europe,0,national,Cyrillic,255.0,143513328.0,2561310169359.0,17847.194,91.23,18,13,5,0,0,0,0,0,6,0,2,0,,39.0,0.769
+59,Ukrainian,Europe,карта світу,UA,Ukraine,EU,Eastern Europe,0,national,Cyrillic,39.0,38980376.0,214233312784.0,5495.927,30.231,18,12,6,0,0,0,0,0,2,0,0,0,,12.0,0.75
+60,Polish,Europe,mapa świata,PL,Poland,EU,Eastern Europe,1,national,Latin,40.0,36435861.0,1035491784197.0,28419.578,19.479,18,12,6,0,0,0,0,0,0,0,0,0,,11.0,0.833
+61,German,Europe,Weltkarte,DE,Germany,EU,Western Europe,1,national,Latin,134.0,83491249.0,5050922925047.0,60496.435,10.434,18,17,1,0,0,0,1,0,0,0,2,0,,8.0,0.529
+62,French,Europe,carte du monde,FR,France,EU,Western Europe,1,national,Latin,310.0,68720337.0,3366315927447.0,48985.731,-9.544,18,18,0,0,0,0,1,0,0,0,4,0,,11.5,0.778
+63,Spanish,Europe,mapa del mundo,ES,Spain,EU,Southern Europe,1,national,Latin,560.0,49355143.0,1906453309986.0,38627.247,-4.352,18,17,1,0,0,1,1,0,0,0,1,0,9.0,11.5,0.235
+64,Italian,Europe,mappa del mondo,IT,Italy,EU,Southern Europe,1,national,Latin,68.0,58915656.0,2551556954100.0,43308.64,12.33,18,14,4,0,0,0,0,0,0,0,2,0,,10.5,0.5
+65,Greek,Europe,παγκόσμιος χάρτης,GR,Greece,EU,Southern Europe,1,national,Greek,13.0,10413962.0,280635521324.0,26948.007,23.526,18,13,5,0,0,0,0,0,0,0,1,0,,0.0,0.769
+66,Hungarian,Europe,világtérkép,HU,Hungary,EU,Eastern Europe,1,national,Latin,13.0,9514251.0,246490213513.0,25907.474,19.138,18,16,2,0,0,0,0,0,0,0,2,0,,4.5,0.938
+67,Finnish,Europe,maailmankartta,FI,Finland,EU,Northern Europe,1,national,Latin,5.8,5646436.0,317039368820.0,56148.581,25.657,18,17,1,0,0,0,4,0,0,0,1,0,,2.0,0.941
+68,Estonian,Europe,maailmakaart,EE,Estonia,EU,Northern Europe,1,national,Latin,1.2,1366475.0,47030833799.0,34417.632,25.912,18,14,4,0,0,0,0,0,0,0,2,0,,12.0,0.786
+69,Icelandic,Europe,heimskort,IS,Iceland,EU,Northern Europe,1,national,Latin,0.4,392404.0,38582528789.0,98323.485,-19.267,18,14,4,0,0,0,1,0,0,0,1,0,,7.0,0.214
+70,Basque,Europe,munduko mapa,ES,Spain,EU,Southern Europe,1,minority,Latin,0.9,49355143.0,1906453309986.0,38627.247,-4.352,18,15,3,0,0,0,1,0,0,0,4,0,,5.5,0.867
+71,Welsh,Europe,map o'r byd,GB,UK,EU,Northern Europe,1,minority,Latin,0.9,69487000.0,4002587541846.0,57601.962,-3.683,18,17,1,0,0,0,0,0,0,0,14,0,,10.0,0.941
+72,Irish,Europe,léarscáil an domhain,IE,Ireland,EU,Northern Europe,1,national,Latin,1.9,5484367.0,721701359046.0,131592.463,-7.713,18,14,3,0,1,0,0,0,0,0,4,0,,6.0,0.714
+73,Albanian,Europe,harta e botës,AL,Albania,EU,Southern Europe,0,national,Latin,7.5,2349580.0,30540188271.0,12998.148,20.116,18,12,5,0,1,0,0,0,0,0,0,0,,10.0,0.75
+74,Maltese,Europe,mappa tad-dinja,MT,Malta,EU,Southern Europe,0,national,Latin,0.5,579704.0,27771821561.0,47906.9,14.4,18,4,6,2,6,0,0,0,0,0,0,0,,7.0,0.75
+75,Portuguese (Portugal),Europe,mapa-mundo,PT,Portugal,EU,Southern Europe,1,national,Latin,10.0,10804871.0,346639825142.0,32081.811,-8.021,18,18,0,0,0,0,0,0,0,0,0,0,,9.0,0.444
+76,Dutch,Europe,wereldkaart,NL,Netherlands,EU,Western Europe,1,national,Latin,25.0,18087633.0,1332767651100.0,73683.917,5.532,18,14,4,0,0,0,1,0,0,0,1,0,,8.0,0.929
+77,Swedish,Europe,världskarta,SE,Sweden,EU,Northern Europe,1,national,Latin,13.0,10596620.0,668998664082.0,63133.213,16.834,18,13,5,0,0,0,0,0,0,0,3,0,,11.0,0.769
+78,Norwegian,Europe,verdenskart,NO,Norway,EU,Northern Europe,1,national,Latin,5.3,5610870.0,530755719439.0,94594.193,18.647,18,17,1,0,0,0,2,0,0,0,2,0,,7.0,0.824
+79,Danish,Europe,verdenskort,DK,Denmark,EU,Northern Europe,1,national,Latin,6.0,6009169.0,462526660468.0,76970.154,10.128,18,16,2,0,0,0,0,0,0,0,2,0,,11.0,0.875
+80,Faroese,Europe,heimskort,FO,Faroe Islands,EU,Northern Europe,0,minority,Latin,0.07,54900.0,4052937170.0,73823.992,-6.9,18,12,4,0,2,0,1,0,0,0,1,0,,4.0,0.0
+81,Northern Sámi,Europe,máilmmikárta,NO,Norway,EU,Northern Europe,1,minority,Latin,0.03,5610870.0,530755719439.0,94594.193,18.647,18,1,12,0,5,0,0,0,0,0,0,0,,-2.0,0.0
+82,Latvian,Europe,pasaules karte,LV,Latvia,EU,Northern Europe,1,national,Latin,2.0,1847785.0,48618869160.0,26311.973,24.951,18,15,3,0,0,0,0,0,3,0,3,0,,13.0,0.933
+83,Lithuanian,Europe,pasaulio žemėlapis,LT,Lithuania,EU,Northern Europe,1,national,Latin,3.0,2888774.0,95210150818.0,32958.671,23.689,18,15,3,0,0,0,0,0,1,0,0,0,,9.5,0.933
+84,Belarusian,Europe,карта свету,BY,Belarus,EU,Eastern Europe,0,national,Cyrillic,5.0,9085991.0,93397215864.0,10279.255,28.063,18,15,3,0,0,0,0,0,4,0,0,0,,33.0,0.8
+85,Czech,Europe,mapa světa,CZ,Czechia,EU,Eastern Europe,1,national,Latin,11.0,10886878.0,391026962800.0,35917.272,15.897,18,16,2,0,0,0,1,0,0,0,3,0,,12.0,0.875
+86,Slovak,Europe,mapa sveta,SK,Slovakia,EU,Eastern Europe,1,national,Latin,7.0,5413813.0,154530066507.0,28543.665,19.284,18,14,3,0,1,0,0,0,0,0,2,0,,11.0,0.786
+87,Slovenian,Europe,zemljevid sveta,SI,Slovenia,EU,Southern Europe,1,national,Latin,2.5,2130986.0,79648204979.0,37376.222,15.015,18,17,1,0,0,0,0,0,0,0,3,0,,4.5,0.765
+88,Croatian,Europe,karta svijeta,HR,Croatia,EU,Southern Europe,0,national,Latin,5.5,3876200.0,105060182186.0,27103.912,16.524,18,12,5,0,1,0,1,0,0,0,3,0,,7.0,0.333
+89,Serbian,Europe,мапа света,RS,Serbia,EU,Southern Europe,0,national,Cyrillic,10.0,6549143.0,99953324473.0,15262.046,20.916,18,15,3,0,0,0,0,0,0,0,4,0,,8.0,0.867
+90,Bosnian,Europe,karta svijeta,BA,Bosnia,EU,Southern Europe,0,national,Latin,2.5,3140095.0,32599982936.0,10381.846,17.975,18,12,5,0,1,1,1,0,0,0,1,0,15.0,10.0,0.25
+91,Macedonian,Europe,карта на светот,MK,North Macedonia,EU,Southern Europe,0,national,Cyrillic,2.0,1820909.0,19101199817.0,10489.926,21.658,18,15,3,0,0,0,0,0,1,0,3,0,,9.0,0.8
+92,Bulgarian,Europe,карта на света,BG,Bulgaria,EU,Eastern Europe,0,national,Cyrillic,8.0,6433302.0,130777235530.0,20328.167,24.825,18,13,4,0,1,0,0,0,0,0,2,0,,18.0,0.769
+93,Romanian,Europe,harta lumii,RO,Romania,EU,Eastern Europe,0,national,Latin,28.0,19020271.0,428677977855.0,22537.953,25.173,18,16,2,0,0,0,1,0,0,0,3,0,,5.0,0.938
+94,Catalan,Europe,mapa del món,ES,Spain,EU,Southern Europe,1,minority,Latin,10.0,49355143.0,1906453309986.0,38627.247,-4.352,18,15,2,1,0,1,1,1,0,0,2,0,16.0,9.0,0.533
+95,Galician,Europe,mapa do mundo,ES,Spain,EU,Southern Europe,1,minority,Latin,3.0,49355143.0,1906453309986.0,38627.247,-4.352,18,16,2,0,0,0,0,0,0,0,2,0,,7.0,0.375
+96,Breton,Europe,kartenn ar bed,FR,France,EU,Western Europe,1,minority,Latin,0.2,68720337.0,3366315927447.0,48985.731,-9.544,18,13,1,2,2,0,0,0,0,0,12,0,,11.0,1.0
+97,Corsican,Europe,carta di u mondu,FR,France,EU,Western Europe,1,minority,Latin,0.15,68720337.0,3366315927447.0,48985.731,-9.544,18,0,3,1,14,0,0,0,0,0,0,0,,,
+98,Luxembourgish,Europe,Weltkaart,LU,Luxembourg,EU,Western Europe,1,national,Latin,0.6,686970.0,101157829491.0,147252.179,5.971,18,15,2,1,0,1,1,1,0,0,1,0,7.0,9.0,0.667
+99,Romansh,Europe,charta dal mund,CH,Switzerland,EU,Western Europe,1,minority,Latin,0.06,9092436.0,1043529899251.0,114769.012,8.3,18,4,10,1,3,0,0,0,0,0,0,0,,21.0,0.5
+100,West Frisian,Europe,wrâldkaart,NL,Netherlands,EU,Western Europe,1,minority,Latin,0.47,18087633.0,1332767651100.0,73683.917,5.532,18,10,4,1,3,0,0,0,0,0,0,0,,14.0,0.6
+101,Scottish Gaelic,Europe,mapa an t-saoghail,GB,UK,EU,Northern Europe,1,minority,Latin,0.07,69487000.0,4002587541846.0,57601.962,-3.683,18,6,9,0,3,0,0,0,0,0,0,0,,3.0,0.667
+102,Yiddish,Europe,וועלט מאַפּע,IL,Israel,AS,Western Asia,1,minority,Hebrew,1.5,10122800.0,610777842874.0,60336.848,35.184,18,10,3,1,4,0,0,0,0,0,0,0,,8.0,0.5
+103,Arabic (Egypt),North Africa,خريطة العالم للاطفال,EG,Egypt,AF,Northern Africa,0,national,Arabic,380.0,118365995.0,365254630180.0,3085.807,31.487,18,17,1,0,0,0,0,0,0,0,17,0,,12.0,0.824
+104,Amazigh/Berber (Kabyle),North Africa,takarḍa n umaḍal,DZ,Algeria,AF,Northern Africa,0,minority,Latin,5.0,47435312.0,287031225988.0,6051.003,2.982,18,0,2,1,15,0,0,0,0,0,0,0,,,
+105,Moroccan Arabic (Darija),North Africa,خريطة العالم,MA,Morocco,AF,Northern Africa,0,national,Arabic,380.0,38430770.0,182374250612.0,4745.527,-9.532,18,14,2,1,1,1,1,1,0,0,1,0,12.0,18.0,0.143
+106,Tamazight (Tifinagh),North Africa,ⵜⴰⴽⴰⵔⴹⴰ ⵏ ⵓⵎⴰⴹⴰⵍ,MA,Morocco,AF,Northern Africa,0,minority,Tifinagh,4.0,38430770.0,182374250612.0,4745.527,-9.532,18,0,0,0,18,0,0,0,0,0,0,0,,,
+107,Amharic,East Africa,የዓለም ካርታ,ET,Ethiopia,AF,Sub-Saharan Africa,0,national,Ethiopic,57.0,135472051.0,126358758448.0,932.729,39.169,18,8,5,2,3,0,1,0,0,0,0,0,,4.0,0.25
+108,Somali,East Africa,khariidadda adduunka,SO,Somalia,AF,Sub-Saharan Africa,0,national,Latin,24.0,19654739.0,12995200000.0,661.174,46.792,18,4,6,0,8,0,1,0,0,0,1,0,,,1.0
+109,Swahili,East Africa,ramani ya dunia,KE,Kenya,AF,Sub-Saharan Africa,0,national,Latin,80.0,57532493.0,135941278879.0,2362.861,37.765,18,10,8,0,0,0,2,0,0,0,0,0,,5.5,0.8
+110,Tigrinya,East Africa,ካርታ ዓለም,ER,Eritrea,AF,Sub-Saharan Africa,0,national,Ethiopic,10.0,3607003.0,2065001626.0,572.498,39.752,18,8,7,0,3,0,0,0,0,0,1,0,,2.0,0.25
+111,Oromo,East Africa,kaartaa addunyaa,ET,Ethiopia,AF,Sub-Saharan Africa,0,minority,Latin,45.0,135472051.0,126358758448.0,932.729,39.169,18,5,10,1,2,0,0,0,0,0,0,0,,2.0,0.8
+112,Kinyarwanda,East Africa,ikarita y'isi,RW,Rwanda,AF,Sub-Saharan Africa,0,national,Latin,15.0,14569341.0,16372132990.0,1123.739,29.851,18,8,6,0,4,0,2,0,0,0,0,0,,4.0,0.875
+113,Kirundi,East Africa,ikarata y'isi,BI,Burundi,AF,Sub-Saharan Africa,0,national,Latin,12.0,14390003.0,3364713864.0,233.823,29.927,18,7,5,0,6,0,2,0,0,0,0,0,,8.0,0.714
+114,Luganda,East Africa,maapu y'ensi,UG,Uganda,AF,Sub-Saharan Africa,0,minority,Latin,11.0,51384894.0,61985829288.0,1206.305,31.891,18,1,3,0,14,0,0,0,0,0,0,0,,,1.0
+115,Hausa,West Africa,taswirar duniya,NG,Nigeria,AF,Sub-Saharan Africa,0,minority,Latin,90.0,237527782.0,290794361542.0,1224.254,8.369,18,8,8,1,1,0,2,0,0,0,0,0,,1.5,0.5
+116,Yoruba,West Africa,maapu agbaye,NG,Nigeria,AF,Sub-Saharan Africa,0,minority,Latin,48.0,237527782.0,290794361542.0,1224.254,8.369,18,5,5,0,8,0,0,0,0,0,0,0,,,0.6
+117,Wolof,West Africa,kartu àddina,SN,Senegal,AF,Sub-Saharan Africa,0,national,Latin,22.0,18931966.0,37006536238.0,1954.712,-14.588,18,0,0,0,18,0,0,0,0,0,0,0,,,
+118,Igbo,West Africa,maapụ ụwa,NG,Nigeria,AF,Sub-Saharan Africa,0,minority,Latin,31.0,237527782.0,290794361542.0,1224.254,8.369,18,2,6,0,10,0,0,0,0,0,0,0,,,0.5
+119,Twi (Akan),West Africa,wiase mfonini,GH,Ghana,AF,Sub-Saharan Africa,0,minority,Latin,11.0,35064272.0,114209905279.0,3257.159,-1.032,18,1,1,0,16,0,0,0,0,0,0,0,,-6.0,0.0
+120,Fula,West Africa,kartal aduna,SN,Senegal,AF,Sub-Saharan Africa,0,minority,Latin,40.0,18931966.0,37006536238.0,1954.712,-14.588,18,1,0,0,17,0,1,0,0,0,0,0,,,0.0
+121,Bambara,West Africa,diɲɛ karti,ML,Mali,AF,Sub-Saharan Africa,0,national,Latin,14.0,25198821.0,30069148581.0,1193.276,-5.697,18,2,6,0,10,0,1,0,0,0,0,0,,11.0,0.5
+122,Lingala,Central Africa,karti ya mokili,CD,Congo - Kinshasa,AF,Sub-Saharan Africa,0,national,Latin,45.0,112832473.0,91030531317.0,806.776,22.985,18,1,2,0,15,0,0,0,0,0,0,0,,,1.0
+123,Sango,Central Africa,kartu ti dunia,CF,Central African Republic,AF,Sub-Saharan Africa,0,national,Latin,5.0,5513282.0,3066109226.0,556.131,20.609,18,0,0,0,18,0,0,0,0,0,0,0,,,
+124,Zulu,Southern Africa,imephu yomhlaba,ZA,South Africa,AF,Sub-Saharan Africa,0,minority,Latin,28.0,64747319.0,427184325997.0,6597.715,25.449,18,3,4,1,10,0,0,0,0,0,1,0,,10.0,0.667
+125,Afrikaans,Southern Africa,wêreldkaart,ZA,South Africa,AF,Sub-Saharan Africa,0,minority,Latin,17.0,64747319.0,427184325997.0,6597.715,25.449,18,17,1,0,0,0,0,0,0,0,7,0,,8.5,0.941
+126,Malagasy,Southern Africa,sarintanin'izao tontolo izao,MG,Madagascar,AF,Sub-Saharan Africa,0,national,Latin,25.0,32740678.0,19620352036.0,599.265,46.989,18,3,3,0,12,0,0,0,1,0,0,0,,31.5,0.667
+127,Shona,Southern Africa,mepu yenyika,ZW,Zimbabwe,AF,Sub-Saharan Africa,0,national,Latin,15.0,16950795.0,51215643906.0,3021.43,29.559,18,2,10,0,6,0,0,0,0,0,0,0,,,0.5
+128,Xhosa,Southern Africa,imaphu yehlabathi,ZA,South Africa,AF,Sub-Saharan Africa,0,minority,Latin,19.0,64747319.0,427184325997.0,6597.715,25.449,18,0,13,1,4,0,0,0,0,0,0,0,,,
+129,Sesotho,Southern Africa,mmapa wa lefatshe,LS,Lesotho,AF,Sub-Saharan Africa,0,national,Latin,14.0,2363325.0,2573572920.0,1088.963,28.37,18,1,11,0,6,1,1,0,0,0,0,0,13.0,,0.0
+130,Setswana,Southern Africa,mmapa wa lefatshe,BW,Botswana,AF,Sub-Saharan Africa,0,national,Latin,14.0,2562122.0,19928479839.0,7778.115,24.398,18,1,11,0,6,1,1,0,0,0,0,0,9.0,,0.0
+131,Chichewa,Southern Africa,mapu a dziko lapansi,MW,Malawi,AF,Sub-Saharan Africa,0,national,Latin,17.0,22216120.0,14918276698.0,671.507,34.051,18,1,4,0,13,0,1,0,0,0,0,0,,,1.0
+132,English (US),North America,world map for kids,US,US,NAM,Northern America,1,national,Latin,1500.0,341784857.0,30769700000000.0,90026.516,-121.484,18,18,0,0,0,0,0,0,0,0,18,0,,11.5,0.778
+133,English (Canada),North America,world map classroom,CA,Canada,NAM,Northern America,1,national,Latin,1500.0,41651653.0,2319899772426.0,55697.664,-90.822,18,16,2,0,0,0,0,0,0,0,9,0,,8.0,0.938
+134,Inuktitut,North America,ᓄᓇᕐᔪᐊᑉ ᓄᓇᙳᐊᖓ,CA,Canada,NAM,Northern America,1,minority,Syllabics,0.04,41651653.0,2319899772426.0,55697.664,-90.822,18,1,5,0,12,0,0,0,0,0,0,0,,5.0,1.0
+135,Greenlandic,North America,silarsuup nunap assinga,GL,Greenland,NAM,Northern America,0,national,Latin,0.057,56831.0,3326543974.0,58533.969,-41.009,18,0,11,0,7,0,0,0,0,0,0,0,,,
+136,Cherokee,North America,ᎡᎶᎯ ᏗᏎᎯᎯ,US,US,NAM,Northern America,1,minority,Cherokee,0.002,341784857.0,30769700000000.0,90026.516,-121.484,18,0,0,0,18,0,0,0,0,0,0,0,,,
+137,Navajo,North America,yáʼákʼeh nahasdzáán bee naltsoos,US,US,NAM,Northern America,1,minority,Latin,0.17,341784857.0,30769700000000.0,90026.516,-121.484,18,0,0,0,18,0,0,0,0,0,0,0,,,
+138,Cree,North America,ᐊᐢᑭᕀ ᒪᓯᓇᐦᐃᑫᐏᓐ,CA,Canada,NAM,Northern America,1,minority,Syllabics,0.1,41651653.0,2319899772426.0,55697.664,-90.822,18,0,2,0,16,0,0,0,0,0,0,0,,,
+139,Spanish (Mexico),Latin America,mapamundi para niños,MX,Mexico,NAM,Latin America and the Caribbean,1,national,Latin,560.0,131946900.0,1832641364776.0,13889.234,-102.877,18,17,0,0,1,0,0,0,0,0,14,0,,10.0,0.824
+140,Portuguese (Brazil),Latin America,mapa-múndi,BR,Brazil,SA,Latin America and the Caribbean,0,national,Latin,265.0,212812405.0,2279920092492.0,10713.286,-57.09,18,15,3,0,0,0,0,0,0,0,1,0,,9.0,0.333
+141,Quechua,Latin America,pachap mapan,PE,Peru,SA,Latin America and the Caribbean,0,minority,Latin,8.0,34576665.0,334854659182.0,9684.412,-74.016,18,0,11,0,7,0,0,0,0,0,0,0,,,
+142,Guarani,Latin America,yvy mapa,PY,Paraguay,SA,Latin America and the Caribbean,0,national,Latin,6.5,7013078.0,49278227554.0,7026.619,-57.632,18,3,15,0,0,0,0,0,0,0,1,0,,,0.667
+143,Haitian Creole,Latin America,kat mond lan,HT,Haiti,NAM,Latin America and the Caribbean,0,national,Latin,13.0,11906095.0,32077278409.0,2694.19,-72.657,18,4,9,0,5,0,0,0,0,0,0,0,,10.0,0.75
+144,Nahuatl,Latin America,tlalticpac amatl,MX,Mexico,NAM,Latin America and the Caribbean,1,minority,Latin,1.7,131946900.0,1832641364776.0,13889.234,-102.877,18,0,0,1,17,0,0,0,0,0,0,0,,,
+145,Maya (Yucatec),Latin America,u mapa yóok'ol kaab,MX,Mexico,NAM,Latin America and the Caribbean,1,minority,Latin,0.8,131946900.0,1832641364776.0,13889.234,-102.877,18,0,1,0,17,0,0,0,0,0,0,0,,,
+146,Aymara,Latin America,uraqpacha mapa,BO,Bolivia,SA,Latin America and the Caribbean,0,minority,Latin,1.7,12581843.0,64768947525.0,5147.811,-64.147,18,0,18,0,0,0,0,0,0,0,0,0,,,
+147,Mapudungun,Latin America,mapu wenu mapa,CL,Chile,SA,Latin America and the Caribbean,1,minority,Latin,0.26,19859921.0,357371159575.0,17994.591,-71.093,18,0,6,1,11,0,0,0,0,0,0,0,,,
+148,Papiamento,Latin America,mapa di mundu,CW,Curaçao,NAM,Latin America and the Caribbean,0,national,Latin,0.34,156263.0,3561178212.0,22789.644,-69.0,18,6,5,7,0,0,0,0,0,0,0,0,,16.0,0.5
+149,Spanish (Argentina),Latin America,planisferio,AR,Argentina,SA,Latin America and the Caribbean,0,national,Latin,560.0,45851378.0,683097891619.0,14898.089,-65.182,18,16,2,0,0,0,0,0,0,0,2,0,,8.0,0.875
+150,Spanish (Chile),Latin America,mapamundi,CL,Chile,SA,Latin America and the Caribbean,1,national,Latin,560.0,19859921.0,357371159575.0,17994.591,-71.093,18,16,2,0,0,0,0,0,0,0,0,0,,14.0,0.562
+151,English (Australia),Oceania,world map,AU,Australia,OC,Australia and New Zealand,1,national,Latin,1500.0,27614411.0,1798518933689.0,65129.723,134.221,18,16,1,1,0,0,0,0,0,0,2,0,,8.0,0.438
+152,Māori,Oceania,mahere o te ao,NZ,New Zealand,OC,Australia and New Zealand,1,minority,Latin,0.19,5324700.0,264057413740.0,49591.041,173.436,18,0,2,0,16,0,0,0,0,0,0,0,,,
+153,Samoan,Oceania,faafanua o le lalolagi,WS,Samoa,OC,Polynesia,0,national,Latin,0.51,219306.0,1287936622.0,5872.783,-172.1,18,0,7,0,11,0,0,0,0,0,0,0,,,
+154,Tongan,Oceania,mape 'o e māmani,TO,Tonga,OC,Polynesia,0,national,Latin,0.19,103742.0,679218219.0,6547.186,-175.2,18,1,10,0,7,0,0,0,0,0,0,0,,,1.0
+155,Hawaiian,Oceania,palapala honua,US,US,NAM,Northern America,1,minority,Latin,0.024,341784857.0,30769700000000.0,90026.516,-121.484,18,7,0,2,9,0,0,0,0,0,6,0,,,0.857
+156,Tok Pisin,Oceania,map bilong graun,PG,Papua New Guinea,OC,Melanesia,0,national,Latin,4.1,10762817.0,32498658654.0,3019.531,149.545,18,0,18,0,0,0,0,0,0,0,0,0,,,
+157,Fijian,Oceania,mape ni vuravura,FJ,Fiji,OC,Melanesia,0,national,Latin,0.64,933154.0,6198013062.0,6642.004,178.882,18,1,10,1,6,0,0,0,0,0,0,0,,,0.0
+158,Bislama,Oceania,map blong wol,VU,Vanuatu,OC,Melanesia,0,national,Latin,0.2,335169.0,1353658841.0,4038.735,167.101,18,9,7,2,0,0,0,0,0,0,0,0,,-6.0,0.889
+159,Chamorro,Oceania,mapan i tano',GU,Guam,OC,Micronesia,0,minority,Latin,0.06,168999.0,6910000000.0,40887.816,144.8,18,0,2,0,16,0,0,0,0,0,0,0,,,
+160,Tahitian,Oceania,hoho'a fenua o te ao,PF,French Polynesia,OC,Polynesia,0,minority,Latin,0.07,282465.0,6323716355.0,22387.61,-149.4,18,0,1,0,17,0,0,0,0,0,0,0,,,
+161,Marshallese,Oceania,mab in lal,MH,Marshall Islands,OC,Micronesia,0,national,Latin,0.06,36282.0,308000000.0,8489.058,171.2,18,0,0,0,18,0,0,0,0,0,0,0,,,
+162,Cook Islands Māori,Oceania,mapu o te ao,CK,Cook Islands,OC,Polynesia,0,minority,Latin,0.02,15000.0,330000000.0,22000.0,-159.8,18,0,1,0,17,0,0,0,0,0,0,0,,,
