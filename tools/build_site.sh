@@ -3,10 +3,10 @@
 # Repository docs, the pipeline code and anything that names the repository are left out.
 set -e
 cd "$(dirname "$0")/.."
-# keep the Vercel project link (_site/.vercel) across rebuilds
-[ -d _site/.vercel ] && mv _site/.vercel .vercel-link
+# the Vercel project link lives in .vercel at the repository root (not committed) and is copied in on every build,
+# so a deploy always goes to the same project and never tries to connect a git repository
 rm -rf _site && mkdir -p _site/results/figures _site/pipeline
-[ -d .vercel-link ] && mv .vercel-link _site/.vercel
+[ -d .vercel ] && cp -R .vercel _site/.vercel
 cp index.html gallery.html _site/
 cp -R assets _site/assets
 cp results/images.csv results/langs.csv results/historical_layouts.csv results/stats.json results/models.json _site/results/

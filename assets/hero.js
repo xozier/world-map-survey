@@ -50,7 +50,7 @@ dash.draw('globe',el=>{const lg=dash.data('langs');if(lg.status!=='ok'||!WM.worl
   STOPS.filter(s=>!s.gam).forEach(s=>{ctx.beginPath();path({type:'LineString',coordinates:d3.range(-84,85,4).map(la=>[s.lon,la])});ctx.strokeStyle=s.col();ctx.lineWidth=s.rare?1.5:2.5;ctx.setLineDash(s.rare?[5,4]:[]);ctx.stroke();ctx.setLineDash([]);});
   ctx.beginPath();path({type:'Sphere'});ctx.strokeStyle=pal.fg;ctx.lineWidth=1.25;ctx.stroke();
   ctx.beginPath();ctx.arc(size/2,size/2,size/2-1.5,0,2*Math.PI);ctx.strokeStyle=pal.line;ctx.lineWidth=1;ctx.stroke();
-  const mid=[-G.lam,-G.phi];ctx.font='600 13px "Source Sans 3",system-ui,sans-serif';ctx.textBaseline='middle';
+  const mid=[-G.lam,-G.phi];ctx.font='600 13px Geist,system-ui,sans-serif';ctx.textBaseline='middle';
   STOPS.filter(s=>!s.gam).forEach(s=>{if(d3.geoDistance([s.lon,-34],mid)>1.35)return;const q=proj([s.lon,-34]);const t=lonLabel(s.lon),w=ctx.measureText(t).width;ctx.fillStyle=pal.bg;ctx.fillRect(q[0]+5,q[1]-9,w+8,18);ctx.fillStyle=s.col();ctx.fillText(t,q[0]+9,q[1]);});
   const facing=((-G.lam+540)%360)-180,cap=document.querySelector('[data-globe-cap]');
   if(cap){const near=STOPS.filter(s=>Math.abs(adiff(sgam(s),G.gam))<20).map(s=>({s,d:Math.abs(adiff(s.lon,facing))})).sort((a,b)=>a.d-b.d)[0]||{d:99};const k=near.d<16?near.s.key:'';
@@ -117,5 +117,40 @@ if('IntersectionObserver' in window){
  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;links.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('on',on);if(on&&a.parentElement.scrollTo)a.parentElement.scrollTo({left:a.offsetLeft-a.parentElement.clientWidth/2+a.clientWidth/2,behavior:reduce?'auto':'smooth'});});}),{rootMargin:'-45% 0px -50% 0px'});
  document.querySelectorAll('.wm-ch').forEach(s=>seen.observe(s));
 }
-dash.draw('globe');dash.draw('facts');dash.draw('explorer');
+// the three-maps chapter: scrolling past a step re-centres the map
+const steps=[...document.querySelectorAll('[data-step-centre]')];
+if(steps.length){const phone=matchMedia('(max-width:860px)').matches;
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;steps.forEach(x=>x.classList.toggle('on',x===e.target));
+  const b=document.querySelector('[data-centre="'+e.target.dataset.stepCentre+'"]');if(b&&b.getAttribute('aria-pressed')!=='true')b.click();}),{rootMargin:phone?'-58% 0px -30% 0px':'-45% 0px -45% 0px'});
+ steps.forEach(x=>io.observe(x));}
+// ---------- moving pieces ----------
+// a strip of maps drifting past under the intro; each opens its language in the explorer
+const TICK=[['0.0','Korean'],['132.0','English (US)'],['58.0','Russian'],['1.0','Japanese'],['19.0','Hindi'],['35.14','Kazakh'],['103.0','Arabic (Egypt)'],['55.0','Turkish'],['109.0','Swahili'],['2.0','Chinese'],['139.0','Spanish (Mexico)'],['47.0','Georgian'],['39.0','Uyghur'],['151.0','English (Australia)'],['6.0','Vietnamese'],['63.8','Spanish'],['125.0','Afrikaans'],['51.0','Persian'],['115.0','Hausa'],['41.0','Tatar']];
+dash.draw('ticker',el=>{if(el.firstChild)return;const tr=document.createElement('div');tr.className='track';
+ [0,1].forEach(rep=>TICK.forEach(([id,name])=>{const b=document.createElement('button');b.dataset.lang=id.split('.')[0];if(rep){b.tabIndex=-1;b.setAttribute('aria-hidden','true');}else b.setAttribute('aria-label','See the results for '+name);
+  const im=img(id,'');im.loading='eager';b.append(im,name);tr.append(b);}));el.append(tr);});
+// scrolling gives the globe a push
+let lastY=scrollY;addEventListener('scroll',()=>{const dy=scrollY-lastY;lastY=scrollY;if(reduce||!G||!G.visible||G.drag||G.target)return;G.lam-=Math.max(-40,Math.min(40,dy))*0.12;},{passive:true});
+if(!reduce&&matchMedia('(hover:hover)').matches){
+ // fact cards lean towards the pointer
+ document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.wm-fact');document.querySelectorAll('.wm-fact').forEach(x=>{if(x!==c&&x.style.transform)x.style.transform='';});
+  if(!c)return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${(px*7).toFixed(2)}deg) rotateX(${(-py*7).toFixed(2)}deg) translateY(-3px)`;});
+ // hovering a language name in the survey grid shows its first result
+ const peek=document.createElement('div');peek.className='wm-peek';document.body.append(peek);let cur=null;
+ document.addEventListener('pointermove',e=>{const t=e.target.closest&&e.target.closest('.wm-tiles-row span[data-lang]');
+  if(!t){if(cur){cur=null;peek.classList.remove('on');}return;}
+  if(t!==cur){cur=t;const im=img(t.dataset.lang+'.0','');im.loading='eager';peek.replaceChildren(im,t.textContent+': first result. Click for all 18.');peek.classList.add('on');}
+  peek.style.left=Math.min(innerWidth-250,e.clientX+16)+'px';peek.style.top=Math.min(innerHeight-200,e.clientY+16)+'px';});
+}
+if(!reduce){
+ // the six big numbers count up when they come into view
+ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const b=e.target,m=b.textContent.trim().match(/^([\d.]+)(.*)$/);if(!m||b.classList.contains('dash-skeleton'))return;io2.unobserve(b);
+  const end=+m[1],dec=(m[1].split('.')[1]||'').length,suf=m[2],t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/900),v=end*(1-Math.pow(1-k,3));b.textContent=v.toFixed(dec)+suf;if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}),{threshold:.6});
+ setTimeout(()=>document.querySelectorAll('.wm-take a>b').forEach(b=>io2.observe(b)),1500);
+ // figures slide up as they come into view
+ document.body.classList.add('wm-anim');const io3=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io3.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('.wm-ch>header,.wm-card:not(.wm-sticky),.wm-stacks figure,.wm-gallery figure,.wm-note').forEach(x=>{x.classList.add('wm-rv');io3.observe(x);});
+ setTimeout(()=>document.querySelectorAll('.wm-rv').forEach(x=>x.classList.add('in')),6000*10);
+}
+dash.draw('globe');dash.draw('facts');dash.draw('ticker');dash.draw('explorer');
 })();

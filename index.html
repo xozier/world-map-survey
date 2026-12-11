@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How the world draws its maps</title>
 <meta name="description" content="I searched Google Images for 'world map' in 163 languages. Three layouts rule the world, the Greenwich map is not centred on Greenwich, and almost nobody puts themselves in the middle.">
 <style>
@@ -130,94 +130,117 @@ html{scroll-behavior:smooth}
 .wm details.wm-more[open]>summary{margin-bottom:12px}
 .wm details.wm-more>div{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
-<style id="atlas">
-/* Atlas look. Layout idea: ruled plates on white paper, a numbered margin column, flat figures with hairline frames. */
-:root{--paper:#fdfdfb;--ink:#14233b;--ink-soft:#5a6678;--rule:#cfd5de;--wash:#f3f5f7;
---font-display:"Barlow Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;--font-body:"Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
---font-anthropic-sans:var(--font-body);--font-anthropic-serif:var(--font-display);
---color-fg:var(--ink);--color-fg-muted:var(--ink-soft);--color-bg:var(--paper);--color-panel:#ffffff;--color-border-line:var(--rule);--cds-text-secondary:var(--ink-soft);
---cds-radius:0px;--cds-chart-grid:#e6e9ee;--cds-chart-axis:#b5bcc8;--cds-chart-muted:#cdd2d9;--cds-chart-reference:#7c8798;--cds-chart-status-critical:#cf4a30;
---cds-surface-popover:#ffffff;--cds-border:var(--ink);--cds-shadow-popover:none;
---wm-sea:#e2eaf1;--wm-land:#d8d1c2;--wm-nodata:#ebe8e1;--wm-gw-pale:#c3d0e6}
-@media (prefers-color-scheme:dark){:root{--paper:#0f1a2b;--ink:#e7ecf3;--ink-soft:#9aa7ba;--rule:#2b3b55;--wash:#14223a;--color-panel:#14223a;
---cds-chart-grid:#22314a;--cds-chart-axis:#40516d;--cds-chart-muted:#46546b;--cds-chart-reference:#8a97ab;--cds-chart-status-critical:#e8705a;--cds-surface-popover:#14223a;
---wm-sea:#16263d;--wm-land:#4c5a70;--wm-nodata:#1b2940;--wm-gw-pale:#2f4a7c;color-scheme:dark}}
-body{background:var(--paper)}main{max-width:1160px;padding:36px 20px 72px}
-.wm{font-size:16px;gap:44px}
-.wm a{text-decoration-color:var(--rule);text-underline-offset:3px}.wm a:hover{text-decoration-color:var(--ink)}
-.wm :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.wm h1{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.005em;font-size:clamp(44px,7.2vw,92px);line-height:.92;margin:0}
-.wm-by{font-family:var(--font-display);font-weight:500;font-size:20px!important;letter-spacing:.14em;text-transform:uppercase;margin:14px 0 0!important;padding-top:12px;border-top:3px solid var(--ink);display:inline-block}
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=ranade@400,500,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<style id="theme">
+/* Layout idea: soft paper, serif display over a plain sans, rounded figures; chapters numbered in the margin. */
+:root{--paper:var(--color-bg);--ink:var(--color-fg);--ink-soft:var(--color-fg-muted);--rule:var(--color-border-line);--wash:color-mix(in srgb,var(--color-fg) 5%,var(--color-bg));
+--font-display:"Ranade","Avenir Next","Segoe UI",system-ui,sans-serif;--font-body:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-sans:var(--font-body);--font-anthropic-serif:var(--font-display);--cds-radius:12px;
+--color-fg:#1d2f26;--color-fg-muted:#6a6f5c;--color-bg:#f3ecdb;--color-panel:#fbf7ec;--color-border-line:#ddd1b8;--cds-text-secondary:#6a6f5c;
+--cds-chart-grid:#e9dfc9;--cds-chart-axis:#c2b596;--cds-chart-muted:#d8ccb1;--cds-chart-reference:#8c8468;--cds-border:#ddd1b8;--cds-surface-popover:#fbf7ec;
+--wm-sea:#e7e8d8;--wm-land:#cfc0a0;--wm-nodata:#e6dcc5;--wm-gw-pale:#b9cfcd}
+@media (prefers-color-scheme:dark){:root{--color-fg:#f0e7c2;--color-fg-muted:#aab09a;--color-bg:#0e2019;--color-panel:#152a21;--color-border-line:#2d4337;--cds-text-secondary:#aab09a;
+--cds-chart-grid:#1f352b;--cds-chart-axis:#476052;--cds-chart-muted:#4b5f53;--cds-surface-popover:#1a3127;--cds-border:#3a5245;
+--wm-sea:#142920;--wm-land:#5d6b58;--wm-nodata:#1c3329;--wm-gw-pale:#2c5a66;color-scheme:dark}}
+main{max-width:1160px;padding:36px 20px 72px}
+.wm{font-size:16px;gap:48px}
+.wm a{text-decoration-color:var(--rule);text-underline-offset:3px}.wm a:hover{text-decoration-color:currentColor}
+.wm :focus-visible{outline:2px solid var(--wm-c0);outline-offset:2px}
+.wm h1{font-family:var(--font-display);font-weight:500;letter-spacing:-.03em;font-size:clamp(40px,6.2vw,78px);line-height:1;margin:0}
+.wm-by{font-size:15px!important;letter-spacing:.04em;color:var(--ink-soft);margin:14px 0 0!important}
 .wm-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
-.wm-intro{display:flex;flex-direction:column;gap:12px;margin-top:22px}
-.wm-intro p{font-size:17px!important;line-height:1.6!important;max-width:62ch!important;margin:0!important;font-family:var(--font-body)!important}
-.wm-intro p.wm-muted{font-size:14px!important;border-top:1px solid var(--rule);padding-top:10px}
+.wm-intro{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.wm-intro p{font-size:17px!important;line-height:1.6!important;max-width:62ch!important;margin:0!important}
+.wm-intro p:first-child{font-size:clamp(18px,1.8vw,20px)!important;line-height:1.5!important}
+.wm-intro p.wm-muted{font-size:14px!important}
 .wm-globe{position:sticky;top:64px;padding-top:6px}
-.wm-globe-cap{font-size:15px!important}
-/* chapters as plates */
-.wm-ch{border-top:3px solid var(--ink);padding-top:14px;gap:22px}
-.wm-ch>header{display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:18px;align-items:start}
+.wm-globe-cap{font-size:15px!important;min-height:4.7em}
+.wm-globe-btns{justify-content:flex-start;align-items:center;gap:6px}
+.wm-btn-lab{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);flex-basis:100%;margin-top:6px}
+/* chapters */
+.wm-ch{border-top:1px solid var(--rule);padding-top:26px;gap:22px}
+.wm-ch>header{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:16px;align-items:start}
 .wm-ch>header>*{grid-column:2}
-.wm-ch>header .wm-num{grid-column:1;grid-row:1 / span 6;font-family:var(--font-display);font-weight:600;font-size:54px;line-height:.9;letter-spacing:0;color:var(--ink);text-transform:none}
-.wm-ch h2{font-family:var(--font-display);font-weight:600;font-size:clamp(30px,4.2vw,46px);line-height:1;max-width:22ch;margin:0 0 10px}
-.wm h3{font-family:var(--font-display);font-weight:600;font-size:21px;letter-spacing:.01em;line-height:1.15;margin:0 0 6px}
-@media (max-width:640px){.wm-ch>header{grid-template-columns:1fr}.wm-ch>header>*,.wm-ch>header .wm-num{grid-column:1;grid-row:auto}.wm-ch>header .wm-num{font-size:34px;margin-bottom:4px}}
-/* flat figures */
-.wm-card{border:1px solid var(--rule);border-top:2px solid var(--ink);border-radius:0;background:var(--color-panel);padding:14px 16px 16px}
-.wm-img,.wm-pics img,.wm-fact .pic img{border-radius:0}
-.wm-img{border:1px solid var(--rule)}
-.wm-tip{border-radius:0;border:1px solid var(--ink);box-shadow:none}
-.wm-legend i{border-radius:0}
-.wm-table thead th{background:var(--color-panel);border-bottom:2px solid var(--ink);font-family:var(--font-display);font-size:15px;letter-spacing:.03em}
-select,.wm-btns button{border-radius:0;border:1px solid var(--ink);background:transparent;color:var(--ink);font-family:var(--font-body)}
-.wm-btns button{padding:5px 12px}.wm-btns button:hover{background:var(--wash)}
-.wm-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-.wm-btns button i{border-radius:0;width:8px;height:8px}
-.wm-top{background:color-mix(in srgb,var(--paper) 92%,transparent);border-bottom:1px solid var(--ink);margin:0 -20px;padding:0 20px}
-.wm-top .wm-toc{gap:0;padding:0}
-.wm-top .wm-toc a{border-radius:0;padding:10px 12px;font-family:var(--font-display);font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft)}
-.wm-top .wm-toc a.on{background:var(--ink);color:var(--paper)}
-.wm-progress{margin:0 -20px}.wm-progress i{background:var(--cds-chart-status-critical)}
-/* numbers */
-.wm-take{gap:0;border-left:1px solid var(--rule)}
-.wm-take a{border-radius:0;border:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);border-top:2px solid var(--ink);background:transparent;padding:14px 16px 18px}
-.wm-take a:hover{background:var(--wash)}
-.wm-take b,.wm-kpi b{font-family:var(--font-display);font-weight:600;font-size:52px;line-height:.95}
+.wm-ch>header .wm-num{grid-column:1;grid-row:1 / span 6;font-family:var(--font-display);font-weight:400;font-size:48px;line-height:1;letter-spacing:0;color:var(--wm-c1);text-transform:none}
+.wm-ch h2{font-family:var(--font-display);font-weight:400;font-size:clamp(26px,3.6vw,40px);line-height:1.08;max-width:24ch;margin:0 0 10px;font-weight:500;letter-spacing:-.02em}
+@media (max-width:640px){.wm-ch>header{grid-template-columns:1fr}.wm-ch>header>*,.wm-ch>header .wm-num{grid-column:1;grid-row:auto}.wm-ch>header .wm-num{font-size:30px;margin-bottom:4px}}
+.wm-card{border-radius:14px;padding:16px 18px 18px}
+.wm-img{border-radius:10px}
+.wm-btns button{border-radius:999px;padding:6px 13px;transition:background .15s,color .15s,border-color .15s}
+.wm-btns button:hover{border-color:var(--ink)}
+.wm-btns button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wm-top{margin:0 -20px;padding:0 20px}
+/* big numbers */
+.wm-take a{border-radius:14px;transition:transform .15s ease,box-shadow .15s ease}
+.wm-take a:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.wm-take b{font-size:46px;font-weight:500;letter-spacing:-.03em}
 .wm-take span b{font-family:inherit;font-size:inherit;line-height:inherit}
-/* fun facts: an index, not cards */
-.wm-facts{gap:26px 22px}
-.wm-fact{background:transparent;border:0;border-top:2px solid var(--ink);border-radius:0;padding:8px 0 0;transition:none}
-.wm-fact:hover{transform:none;box-shadow:none}
-.wm-fact:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
-.wm-fact .pic{height:140px;background:var(--wash);margin:6px 0 10px;order:2}
-.wm-fact .pic img{max-height:124px;max-width:92%;transition:none}.wm-fact:hover .pic img{transform:none}
-.wm-fact .n{order:1;font-family:var(--font-display);font-size:15px;letter-spacing:.14em}
-.wm-fact b{order:3;font-family:var(--font-display);font-weight:600;font-size:25px;line-height:1.05;margin:0 0 6px}
-.wm-fact .t{order:4;font-size:15px;line-height:1.5;color:var(--ink-soft)}
+/* fun facts */
+.wm-facts{gap:18px}
+.wm-fact{border-radius:14px;padding:10px 12px 14px;transition:transform .18s ease,box-shadow .18s ease}
+.wm-fact:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.1)}
+.wm-fact .pic{height:140px;background:var(--wash);border-radius:9px;margin:0 0 10px}
+.wm-fact .pic img{max-height:124px;max-width:92%;border-radius:4px}
+.wm-fact .n{font-size:12px;letter-spacing:.1em;color:var(--wm-c1);font-weight:600}
+.wm-fact b{font-family:var(--font-display);font-weight:500;letter-spacing:-.01em;font-size:20px;line-height:1.2;margin:2px 0 6px}
+.wm-fact .t{font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
 .wm-fact[hidden]{display:none}
-.wm-pics figure,.wm-ex-grid figure{border-radius:0}
-.wm-pics figure{border:0;border-top:1px solid var(--ink);background:transparent;padding:8px 0 0}
-.wm-pics a{background:var(--wash)}
-.wm-ex-grid figure{background:transparent}
-.wm-note{border-left:3px solid var(--ink)}
-.wm details.wm-more{border-radius:0;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);background:transparent;padding:10px 0}
-.wm details summary{font-family:var(--font-display);font-size:19px;letter-spacing:.02em}
-.wm-stacks figcaption,.wm-gallery figcaption{font-size:14px}
-.wm-tiles-reg h4{font-family:var(--font-display);font-size:14px;letter-spacing:.12em;color:var(--ink)}
-.wm-tiles-row .t a{border-radius:0}
-.wm-globe-btns{justify-content:flex-start;align-items:center;gap:6px}.wm-btn-lab{font-family:var(--font-display);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);flex-basis:100%;margin-top:6px}
-.wm-globe-cap{min-height:4.7em}
-.wm-foot{border-top:1px solid var(--rule);padding-top:12px}
-@media (max-width:860px){.wm-hero{grid-template-columns:1fr}.wm-globe{position:static}}
+/* scroll-driven map */
+.wm-scrolly{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:start}
+.wm-sticky{position:sticky;top:60px}
+.wm-steps{display:flex;flex-direction:column}
+.wm-step{min-height:62vh;display:flex;flex-direction:column;justify-content:center;opacity:.3;transition:opacity .3s}
+.wm-step.on{opacity:1}
+.wm-step:last-child{min-height:44vh}
+.wm-step b{font-family:var(--font-display);font-weight:500;letter-spacing:-.01em;font-size:26px;line-height:1.15;display:block;margin-bottom:8px}
+.wm-step p{margin:0;font-size:16px;line-height:1.6}
+.wm-step i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
+.wm-narrow{display:none}
+.wm-anim .wm-rv{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.wm-anim .wm-rv.in{opacity:1;transform:none}
+@media (max-width:860px){
+ /* phone: title, then the globe, then the text */
+ .wm-hero{grid-template-columns:minmax(0,1fr);gap:0}.wm-hero>div:first-child{display:contents}.wm-hero>*,.wm-hero>div:first-child>*{min-width:0}
+ .wm-globe{position:static;order:1;margin:18px 0 6px}.wm-globe>[data-draw=globe]{display:flex;justify-content:center}
+ .wm-intro{order:2}
+ .wm-globe-btns{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:2px 20px 8px;scrollbar-width:none;align-self:stretch;width:calc(100% + 40px);max-width:100vw;box-sizing:border-box;justify-content:flex-start!important}.wm-globe-btns::-webkit-scrollbar{display:none}
+ .wm-globe-btns button{flex:none}.wm-btn-lab{flex-basis:auto;margin:0 2px 0 6px}
+ /* phone: the map stays pinned at the top while its three steps scroll past underneath */
+ .wm-scrolly{grid-template-columns:1fr;gap:0}
+ .wm-sticky{order:-1;position:sticky;top:44px;z-index:5;padding:10px 12px 8px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+ .wm-sticky .wm-btns,.wm-sticky>p.wm-muted{display:none}.wm-sticky h3{font-size:15px;margin-bottom:4px}.wm-sticky .wm-legend{font-size:11px;margin-bottom:4px!important;display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;line-height:1.3}
+ .wm-step{min-height:58vh;justify-content:flex-start;padding-top:26vh}.wm-step:last-child{min-height:50vh}
+ /* phone: fun facts become a swipeable row */
+ .wm-wide{display:none}.wm-narrow{display:inline}
+ .wm-facts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:4px 20px 14px;scrollbar-width:none}.wm-facts::-webkit-scrollbar{display:none}
+ .wm-fact,.wm-fact[hidden]{display:flex;flex:0 0 74vw;scroll-snap-align:center}
+ .wm-fact .pic{height:190px}.wm-fact .pic img{max-height:172px}
+ #facts-more{display:none}
+}
+/* moving pieces */
+.wm-kin span{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+.wm-kin i{display:inline-block;font-style:normal;animation:wm-rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes wm-rise{from{transform:translateY(105%)}to{transform:none}}
+.wm-ticker{overflow:hidden;margin:0 -20px;padding:6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.wm-ticker .track{display:flex;gap:14px;width:max-content;animation:wm-slide 70s linear infinite}
+.wm-ticker:hover .track,.wm-ticker:focus-within .track{animation-play-state:paused}
+@keyframes wm-slide{to{transform:translateX(-50%)}}
+.wm-ticker button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--ink-soft);transition:transform .2s ease}
+.wm-ticker button:hover{transform:translateY(-4px) rotate(-1.5deg);color:var(--ink)}
+.wm-ticker img{height:104px;width:auto;border-radius:8px;border:1px solid var(--rule);background:#fff;display:block}
+.wm-fact{transform-style:preserve-3d;will-change:transform}
+.wm-peek{font-family:var(--font-body);position:fixed;z-index:60;pointer-events:none;background:var(--color-panel);border:1px solid var(--rule);border-radius:10px;padding:6px;box-shadow:0 10px 28px rgba(0,0,0,.18);opacity:0;transform:scale(.92);transition:opacity .12s,transform .12s;font-size:12.5px;color:var(--ink-soft)}
+.wm-peek.on{opacity:1;transform:none}.wm-peek img{display:block;max-width:220px;max-height:150px;border-radius:6px;margin-bottom:4px}
+.wm-tiles-row span[data-lang]{cursor:pointer}.wm-tiles-row span[data-lang]:hover{color:var(--wm-c1)}
+@media (prefers-reduced-motion:reduce){.wm-anim .wm-rv{opacity:1;transform:none;transition:none}.wm-step{opacity:1}.wm-kin i{animation:none}.wm-ticker .track{animation:none}.wm-ticker{overflow-x:auto}}
 </style>
 <script src="assets/d3.min.js"></script>
 <script>
 // Minimal stand-in for the Claude dashboard runtime: loads the data files and runs the drawings.
 (function(){const DATA={},calcs={},draws={},state={};
 // Greenwich layout, Pacific/other layouts, Russian-centred, historical, then two spare colours
-window.dash={colors:matchMedia('(prefers-color-scheme:dark)').matches?['#7499dc','#ea735c','#52b188','#b98ab6','#d6a94f','#8d97a6']:['#27457a','#cf4a30','#2f7a57','#7a4a78','#b8862b','#6d7683'],
+window.dash={colors:matchMedia('(prefers-color-scheme:dark)').matches?['#5aa3b5','#e0745e','#a3b35a','#f4b13b','#c2788f','#a89880']:['#24566b','#c8553a','#7a8a3c','#dc9a1c','#6b1f33','#a89880'],
  data(id){if(calcs[id]){if(!(id in state)){const c=calcs[id];const ins=c.inputs.map(i=>dash.data(i));if(ins.some(x=>x.status!=='ok'))return {status:ins.some(x=>x.status==='error')?'error':'loading',data:[]};state[id]=c.fn(...ins.map(x=>x.data));}return {status:'ok',data:state[id]};}
    if(DATA[id]===undefined)return {status:'loading',data:[]};if(DATA[id]===null)return {status:'error',data:[]};return {status:'ok',data:DATA[id]};},
  calc(id,o){calcs[id]=o;},
@@ -236,19 +259,20 @@ let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{for(const
 </head><body><main>
 
 <div class="wm">
-<header class="wm-hero"><div><h1>How the world draws its maps</h1>
-<p class="wm-by">Zahra · December 2026</p>
+<header class="wm-hero"><div><h1 class="wm-kin" aria-label="How the world draws its maps"><span aria-hidden="true"><i style="animation-delay:0ms">How</i></span> <span aria-hidden="true"><i style="animation-delay:90ms">the</i></span> <span aria-hidden="true"><i style="animation-delay:180ms">world</i></span> <span aria-hidden="true"><i style="animation-delay:270ms">draws</i></span> <span aria-hidden="true"><i style="animation-delay:360ms">its</i></span> <span aria-hidden="true"><i style="animation-delay:450ms">maps</i></span></h1>
+<p class="wm-by">Zahra - Dec 26</p>
 <div class="wm-intro">
-<p>I saw an educational world map in Korea, and it was not centred the way I was used to. Every map I grew up with had Europe and Africa in the middle, the Greenwich version, and I had never thought of that as a choice. It was a little mind-blowing to realise that a world map is a point of view.</p>
-<p>This page is what came out of that. I wanted to know whether countries put themselves in the middle, or their region, which languages get a different map at all, and whether the number of speakers or the size of the economy has anything to do with it. So I searched Google Images for “world map” in 163 languages and went through the top 18 pictures from each.</p>
-<p>It is a for-fun project, so please don’t read it as proof of anything. Some of my search phrases are probably wrong, especially for smaller languages, and Google’s top results are not the same as the maps people really use.</p>
-<p>I’m thinking of doing comparisons with a historical lens soon as well. If you also find this cool, let’s chat! Any ideas and comments are appreciated.</p>
-<p class="wm-muted">A note on words: I don’t call any map standard or correct. The most common layout, with Europe and Africa in the middle and north at the top, is the “Greenwich layout”. Everything else is an “other layout”.</p></div></div>
+<p>Recently I saw an educational map in Korea, and that’s where the idea for this atlas came from. It showed the world from a different perspective than what I’m used to seeing, which is the Greenwich version where Europe and Africa are in the middle.</p>
+<p>It made me wonder if Korea was just putting itself in the middle, and whether every country does that or it’s more of a regional thing. And does it change with how many people speak a language, or how big the economy is?</p>
+<p>So I googled “world map” in 163 languages and looked at the first 18 pictures for each one. It’s a for-fun project, so don’t take it as proof of anything. Some of my translations are probably off, especially for the smaller languages, and what Google shows first isn’t necessarily the map people actually use.</p>
+<p>I’m thinking of doing comparisons with a historical lens soon as well. If you also find this cool, let’s chat! Any ideas and comments are appreciated :)</p>
+<p class="wm-muted">A note on words: the most common layout, with Europe and Africa in the middle and north at the top, is the “Greenwich layout”. Everything else is an “other layout”.</p></div></div>
 <div class="wm-globe"><div data-draw="globe" data-source="langs"></div>
 <p class="wm-globe-cap" data-globe-cap aria-live="off">Drag the globe, or pick a layout below.</p>
 <div class="wm-btns wm-globe-btns" role="group" aria-label="Turn the globe to a layout" data-globe-btns><button data-globe-toggle aria-pressed="false">Pause</button></div></div></header>
+<div class="wm-ticker" data-draw="ticker" aria-label="A moving strip of world maps from the survey. Click one to see all 18 results for its language."></div>
 <div class="wm-top"><nav class="wm-toc" aria-label="Chapters"><a href="#facts">Fun facts</a><a href="#short">1. The short version</a><a href="#three">2. Three maps</a><a href="#cut">3. The cut, not the centre</a><a href="#self">4. Nobody in the middle</a><a href="#soviet">5. The Soviet map</a><a href="#odd">6. Odd ones out</a><a href="#size">7. The size debate</a><a href="#nomap">8. No map at all</a><a href="#copies">9. Same pictures everywhere</a><a href="#kids">10. Kids’ maps</a><a href="#money">11. Not about money</a><a href="#old">12. Old maps</a><a href="#stacks">13. All the stacks</a><a href="#all">14. Every search</a><a href="#method">15. How this was done</a></nav><div class="wm-progress"><i></i></div></div>
-<section class="wm-ch" id="facts" style="border-top:0;padding-top:0"><header><div class="wm-num">00</div><h2>Fun facts</h2><p>Click any one to jump to the chapter behind it.</p></header><div class="wm-facts" data-draw="facts"></div><div class="wm-btns"><button id="facts-more" aria-expanded="false">More fun facts</button></div></section>
+<section class="wm-ch" id="facts" style="border-top:0;padding-top:0"><header><div class="wm-num">00</div><h2>Fun facts</h2><p><span class="wm-wide">Click any one to jump to the chapter behind it.</span><span class="wm-narrow">Swipe through them. Tap one to jump to its chapter.</span></p></header><div class="wm-facts" data-draw="facts"></div><div class="wm-btns"><button id="facts-more" aria-expanded="false">More fun facts</button></div></section>
 
 <section class="wm-ch" id="short"><header><div class="wm-num">01</div><h2>The short version</h2><p>The big picture in six numbers. Each one links to its chapter.</p></header><div class="wm-take">
 <a href="#three"><b data-story="gw_share" data-suffix="%" class="dash-skeleton">&nbsp;</b><span>of whole-world maps use one layout: Europe and Africa in the middle, the Pacific split between the two edges.</span></a>
@@ -266,11 +290,15 @@ let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{for(const
 <div data-draw="explorer" data-source="images langs"></div></div>
 <p class="wm-note">It is one search per language, on one night, from one laptop in Korea. Partial maps (regions, globes, single hemispheres) are left out of every number, and historical maps are kept in <a href="#old">their own chapter</a>.</p></section>
 
-<section class="wm-ch" id="three"><header><div class="wm-num">02</div><h2>Three maps rule the world</h2><p>Colour each country by the world maps its searches returned and the planet splits into three blocks. Almost everywhere gets the Greenwich layout. Japan, Korea, China and Taiwan get a map with the Pacific in the middle. And a band of countries from Latvia to Mongolia gets a third map, centred about 40° east of Greenwich.</p><p>Use the buttons to redraw this map the way each block draws it.</p></header><div class="wm-card"><h3>Which world map each country’s searches returned</h3>
+<section class="wm-ch" id="three"><header><div class="wm-num">02</div><h2>Three maps rule the world</h2><p>Colour each country by the world maps its searches returned and the planet splits into three blocks. Almost everywhere gets the Greenwich layout. Japan, Korea, China and Taiwan get a map with the Pacific in the middle. And a band of countries from Latvia to Mongolia gets a third map, centred about 40° east of Greenwich.</p><p>Scroll on, and the map redraws itself the way each block draws it.</p></header><div class="wm-scrolly"><div class="wm-steps">
+<div class="wm-step on" data-step-centre="10"><b><i style="background:var(--wm-c0)"></i>The Greenwich layout</b><p>Europe and Africa in the middle, the Pacific split between the two edges. 89% of all the world maps look like this, and it is what the Americas, Africa, Europe and most of Asia get.</p></div>
+<div class="wm-step" data-step-centre="42"><b><i style="background:var(--wm-c2)"></i>The Russian-centred layout</b><p>Slide the middle about 40° east and Russia sits whole in the centre. 60 maps in 19 languages do this, nearly all from the former Soviet Union and Mongolia.</p></div>
+<div class="wm-step" data-step-centre="151"><b><i style="background:var(--wm-c1)"></i>The Pacific-centred layout</b><p>Now the Pacific is in the middle and the Atlantic is cut in two. This is the map in Japan, Korea, China and Taiwan. In Japanese, 14 of 17 world maps look like this.</p></div>
+</div><div class="wm-card wm-sticky"><h3>Which world map each country’s searches returned</h3>
 <div class="wm-btns" role="group" aria-label="Centre the map"><button data-centre="10" aria-pressed="true">Greenwich layout</button><button data-centre="42" aria-pressed="false">Russian-centred</button><button data-centre="151" aria-pressed="false">Pacific-centred</button></div>
 <div class="wm-legend" style="margin-bottom:8px"><span><i style="background:var(--wm-gw-pale)"></i>Only Greenwich-layout maps</span><span><i style="background:var(--wm-c2)"></i>Russian-centred maps (stronger = larger share)</span><span><i style="background:var(--wm-c1)"></i>Other layouts, mostly Pacific-centred</span><span><i style="background:var(--wm-nodata)"></i>Not searched, or fewer than 5 world maps returned</span></div>
 <div class="wm-chart" data-draw="worldmap" data-source="langs"></div>
-<p class="wm-muted" style="margin-top:8px">Searches are grouped by the country Google was set to, so India combines ten languages and Russia eight. Hover a country for its numbers.</p></div>
+<p class="wm-muted" style="margin-top:8px">Searches are grouped by the country Google was set to, so India combines ten languages and Russia eight. Hover a country for its numbers.</p></div></div>
 <div class="wm-two"><div class="wm-card "><h3>Share of each region’s world maps in each layout</h3><p class="wm-muted">Regions with at least 10 whole-world maps.</p><div class="wm-chart " data-draw="layout-region" data-source="layout_region"></div></div>
 <div class="wm-card "><h3>How many maps of each kind</h3><p class="wm-muted">All 1,439 whole-world maps.</p><div class="wm-chart " data-draw="bands" data-source="bands"></div></div></div>
 <h3>What each of the three looks like</h3><p class="wm-muted">Every map of a kind laid on top of the others, exactly as printed. Dark areas are where the maps agree.</p><div class="wm-stacks"><figure><img class="wm-img" src="results/figures/stacks/band_greenwich.jpg" alt="Centred near Greenwich, stacked" loading="lazy"><figcaption><b>Centred near Greenwich</b> <span>1012 maps</span></figcaption></figure><figure><img class="wm-img" src="results/figures/stacks/band_russian-centred.jpg" alt="Russian-centred (38–75°E), stacked" loading="lazy"><figcaption><b>Russian-centred (38–75°E)</b> <span>60 maps</span></figcaption></figure><figure><img class="wm-img" src="results/figures/stacks/band_pacific.jpg" alt="Pacific-centred, stacked" loading="lazy"><figcaption><b>Pacific-centred</b> <span>42 maps</span></figcaption></figure></div><p class="wm-prose">The Pacific layout is not rare where it lives: <b data-draw="s-popw" data-source="stats" class="dash-skeleton">&nbsp;</b>% of maps are in another layout once each country is weighted by its population, against <b data-draw="k-share" data-source="totals" class="dash-skeleton">&nbsp;</b> of maps counted one by one. China, Japan and Korea are big. Outside East Asia the share drops to <b data-draw="other-share" data-source="totals" class="dash-skeleton">&nbsp;</b>.</p></section>
@@ -297,7 +325,7 @@ let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{for(const
 
 <section class="wm-ch" id="odd"><header><div class="wm-num">06</div><h2>The odd ones out</h2><p>Outside East Asia, a map in another layout is a curiosity. Only <b data-draw="other-share" data-source="totals" class="dash-skeleton">&nbsp;</b> of whole-world maps there break from the Greenwich layout. Here is every one.</p><p>Most of them are not local traditions. They are things that travel: one Pacific-centred wall map sold on a shopping site shows up in Indonesian, Javanese and Sundanese; a news story about a new projection puts the same poster into Arabic and Moroccan Arabic results; the same south-up poster appears in Kazakh and Malayalam; and an ocean-centred map from Setswana Wikipedia appears in Setswana and Sesotho.</p></header><div class="wm-pics" data-draw="pics-other" data-source="images langs"></div>
 <p class="wm-muted">Captions: language · search query and result position · layout (measured centre in brackets) · site. The full table with East Asia is <a href="results/figures/other_layout_maps_by_language.png">here as one picture</a>.</p>
-<div class="wm-two"><div class="wm-card "><h3>Share of each language’s world maps in another layout</h3><p class="wm-muted">Languages with at least 5 whole-world maps. Blue is Pacific-centred, orange is any other kind.</p><div class="wm-chart " data-draw="langbars" data-source="lang_any"></div></div>
+<div class="wm-two"><div class="wm-card "><h3>Share of each language’s world maps in another layout</h3><p class="wm-muted">Languages with at least 5 whole-world maps. Teal is Pacific-centred, rust is any other kind.</p><div class="wm-chart " data-draw="langbars" data-source="lang_any"></div></div>
 <div style="display:flex;flex-direction:column;gap:var(--cds-gap-lg)"><div class="wm-card "><h3>Which other layouts</h3><div class="wm-chart short" data-draw="nonstd-types" data-source="nonstd_types"></div></div><div class="wm-card "><h3>Does Google push them down the page?</h3><p class="wm-muted">Share of world maps in another layout at each result position. There is no clear pattern.</p><div class="wm-chart short" data-draw="rank" data-source="by_rank"></div></div></div></div>
 <details class="wm-more"><summary>Table: every map in another layout</summary><div><div class="wm-tablewrap"><table class="wm-table"><thead><tr><th>Language</th><th class=n>Result</th><th>Type</th><th class=n>Centre °</th><th>Kids</th><th class=n>Languages sharing it</th><th>Site</th></tr></thead><tbody data-draw="nonstd-table" data-source="nonstd_list" data-row-key="id"></tbody></table></div></div></details></section>
 
